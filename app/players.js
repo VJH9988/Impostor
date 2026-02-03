@@ -19,6 +19,16 @@ const CATEGORY_EMOJIS = {
   "Variado": "🎒"
 };
 
+const CATEGORY_LABELS = {
+  Todas: 'allCategories',
+  Deportes: 'categorySports',
+  Profesiones: 'categoryProfessions',
+  Comida: 'categoryFood',
+  Animales: 'categoryAnimals',
+  Transporte: 'categoryTransport',
+  Variado: 'categoryMixed'
+};
+
 export default function PlayersScreen() {
   const router = useRouter();
   
@@ -38,6 +48,7 @@ export default function PlayersScreen() {
   const [editingIndex, setEditingIndex] = useState(null);
 
   const availableCategories = Object.keys(wordsData).filter(key => key !== 'Palabras');
+  const getCategoryLabel = (category) => i18n.t(CATEGORY_LABELS[category] || category);
 
   const toggleCategory = (cat) => {
     if (cat === 'Todas') {
@@ -240,7 +251,7 @@ export default function PlayersScreen() {
                         onPress={() => toggleCategory('Todas')}
                     >
                         <Text style={[styles.catRowText, selectedCategories.includes('Todas') && styles.catRowTextSelected]}>
-                            {CATEGORY_EMOJIS['Todas']}  {i18n.t('allCategories')}
+                            {CATEGORY_EMOJIS['Todas']}  {getCategoryLabel('Todas')}
                         </Text>
                         {selectedCategories.includes('Todas') && <Text style={styles.checkMark}>✓</Text>}
                     </TouchableOpacity>
@@ -252,7 +263,7 @@ export default function PlayersScreen() {
                             onPress={() => toggleCategory(cat)}
                         >
                             <Text style={[styles.catRowText, selectedCategories.includes(cat) && styles.catRowTextSelected]}>
-                                {CATEGORY_EMOJIS[cat] || '📁'}  {cat}
+                                {CATEGORY_EMOJIS[cat] || '📁'}  {getCategoryLabel(cat)}
                             </Text>
                             {selectedCategories.includes(cat) && <Text style={styles.checkMark}>✓</Text>}
                         </TouchableOpacity>
