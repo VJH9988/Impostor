@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useContext } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Alert, ImageBackground } from 'react-native';
 import { useRouter } from 'expo-router';
-import wordsData from './words.json';
+import gameData from './gameData';
 import { PlayersContext } from '../PlayersContext';
 import i18n from '../app/translations';
 
@@ -47,15 +47,17 @@ export default function GameScreen() {
 
       let availableWords = [];
 
+      const localeData = gameData[i18n.locale] || gameData.es;
+
       if (useCustomWords && customWords.length > 0) {
         availableWords = customWords;
       } else {
         if (selectedCategories.includes('Todas')) {
-           availableWords = wordsData['Palabras']; 
+           availableWords = localeData['Palabras']; 
         } else {
            selectedCategories.forEach(cat => {
-             if (cat !== 'Palabras' && wordsData[cat]) {
-               availableWords = [...availableWords, ...wordsData[cat]];
+             if (cat !== 'Palabras' && localeData[cat]) {
+               availableWords = [...availableWords, ...localeData[cat]];
              }
            });
         }
