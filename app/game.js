@@ -1,8 +1,9 @@
 import React, { useState, useEffect, useContext } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Alert, ImageBackground } from 'react-native';
 import { useRouter } from 'expo-router';
-import wordsData from './words.json';
+import gameData from './gameData';
 import { PlayersContext } from '../PlayersContext';
+import i18n from '../app/translations';
 
 
 const bgImage = require('../assets/images/backgroundimposter.jpg');
@@ -46,15 +47,17 @@ export default function GameScreen() {
 
       let availableWords = [];
 
+      const localeData = gameData[i18n.locale] || gameData.es;
+
       if (useCustomWords && customWords.length > 0) {
         availableWords = customWords;
       } else {
         if (selectedCategories.includes('Todas')) {
-           availableWords = wordsData['Palabras']; 
+           availableWords = localeData['Palabras']; 
         } else {
            selectedCategories.forEach(cat => {
-             if (cat !== 'Palabras' && wordsData[cat]) {
-               availableWords = [...availableWords, ...wordsData[cat]];
+             if (cat !== 'Palabras' && localeData[cat]) {
+               availableWords = [...availableWords, ...localeData[cat]];
              }
            });
         }
@@ -65,7 +68,7 @@ export default function GameScreen() {
         setWord(randomWord);
       } else {
         setWord('ERROR');
-        Alert.alert("Error", "No se encontraron palabras.");
+        Alert.alert(i18n.t('error'), i18n.t('gameNoWords'));
         router.back();
       }
     }
@@ -97,7 +100,7 @@ export default function GameScreen() {
     router.back(); 
   };
 
-  if (!players.length) return <View style={styles.container}><Text style={styles.title}>Error: Sin jugadores</Text></View>;
+  if (!players.length) return <View style={styles.container}><Text style={styles.title}>{i18n.t('gameNoPlayers')}</Text></View>;
 
 
   const GameLayout = ({ children }) => (
@@ -112,18 +115,18 @@ export default function GameScreen() {
     if (!solutionRevealed) {
       return (
         <GameLayout>
-          <Text style={styles.subTitle}>El jugador que empieza es:</Text>
+          <Text style={styles.subTitle}>{i18n.t('gamePlayerStarts')}</Text>
           <Text style={styles.bigName}>{players[firstPlayerIndex]}</Text>
           
           {isRandomImpostors && (
              <Text style={{color: '#aaa', marginTop: 20, fontStyle: 'italic'}}>
-               (Nº de impostores desconocido...)
+               {i18n.t('gameUnknownImpostors')}
              </Text>
           )}
 
           <View style={{ height: 50 }} />
           <TouchableOpacity style={styles.revealAllButton} onPress={() => setSolutionRevealed(true)}>
-            <Text style={styles.buttonText}>Revelar impostor y palabra</Text>
+            <Text style={styles.buttonText}>{i18n.t('gameRevealImpostorWord')}</Text>
           </TouchableOpacity>
         </GameLayout>
       );
@@ -131,11 +134,13 @@ export default function GameScreen() {
 
     return (
       <GameLayout>
-        <Text style={styles.subTitle}>La palabra era:</Text>
+        <Text style={styles.subTitle}>{i18n.t('gameWordWas')}</Text>
         <Text style={styles.wordResult}>{word}</Text>
 
         <Text style={[styles.subTitle, { marginTop: 30 }]}>
-            {isRandomImpostors ? `Había ${finalImpostorCount} impostor(es):` : 'Los impostores eran:'}
+            {isRandomImpostors
+              ? i18n.t('gameImpostorCount', { count: finalImpostorCount })
+              : i18n.t('gameImpostorsWere')}
         </Text>
         
         <View style={styles.impostorList}>
@@ -145,7 +150,7 @@ export default function GameScreen() {
         </View>
 
         <TouchableOpacity style={styles.exitButton} onPress={backToPlayers}>
-          <Text style={styles.buttonText}>Volver a Jugadores</Text>
+          <Text style={styles.buttonText}>{i18n.t('gameBackToPlayers')}</Text>
         </TouchableOpacity>
       </GameLayout>
     );
@@ -153,7 +158,7 @@ export default function GameScreen() {
 
   return (
     <GameLayout>
-      <Text style={styles.title}>Turno de {currentPlayer}</Text>
+      <Text style={styles.title}>{i18n.t('gameTurn', { player: currentPlayer })}</Text>
 
       <TouchableOpacity
         style={styles.revealArea}
@@ -163,14 +168,14 @@ export default function GameScreen() {
       >
         <Text style={styles.word}>
           {showWord 
-            ? (isImpostor ? '¡Eres el impostor!' : word) 
-            : 'Mantén pulsado para ver tu palabra'}
+            ? (isImpostor ? i18n.t('gameYouAreImpostor') : word) 
+            : i18n.t('gameHoldToSeeWord')}
         </Text>
       </TouchableOpacity>
 
       {revealed && (
         <TouchableOpacity style={styles.button} onPress={nextPlayer}>
-          <Text style={styles.buttonText}>Siguiente jugador</Text>
+          <Text style={styles.buttonText}>{i18n.t('gameNextPlayer')}</Text>
         </TouchableOpacity>
       )}
     </GameLayout>

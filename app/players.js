@@ -2,7 +2,7 @@ import React, { useState, useContext } from 'react';
 import { View, Text, TextInput, TouchableOpacity, StyleSheet, ScrollView, Alert, Switch, ImageBackground, Image } from 'react-native';
 import { useRouter } from 'expo-router';
 import { PlayersContext } from '../PlayersContext';
-import wordsData from './words.json';
+import gameData from './gameData';
 import i18n from '../app/translations';
 
 const bgImage = require('../assets/images/backgroundimposter.jpg'); 
@@ -17,6 +17,16 @@ const CATEGORY_EMOJIS = {
   "Animales": "🦁",
   "Transporte": "🚀",
   "Variado": "🎒"
+};
+
+const CATEGORY_LABELS = {
+  Todas: 'allCategories',
+  Deportes: 'categorySports',
+  Profesiones: 'categoryProfessions',
+  Comida: 'categoryFood',
+  Animales: 'categoryAnimals',
+  Transporte: 'categoryTransport',
+  Variado: 'categoryMixed'
 };
 
 export default function PlayersScreen() {
@@ -37,7 +47,9 @@ export default function PlayersScreen() {
   const [customInput, setCustomInput] = useState(''); 
   const [editingIndex, setEditingIndex] = useState(null);
 
-  const availableCategories = Object.keys(wordsData).filter(key => key !== 'Palabras');
+  const localeData = gameData[i18n.locale] || gameData.es;
+  const availableCategories = Object.keys(localeData).filter(key => key !== 'Palabras');
+  const getCategoryLabel = (category) => i18n.t(CATEGORY_LABELS[category] || category);
 
   const toggleCategory = (cat) => {
     if (cat === 'Todas') {
@@ -240,7 +252,7 @@ export default function PlayersScreen() {
                         onPress={() => toggleCategory('Todas')}
                     >
                         <Text style={[styles.catRowText, selectedCategories.includes('Todas') && styles.catRowTextSelected]}>
-                            {CATEGORY_EMOJIS['Todas']}  {i18n.t('allCategories')}
+                            {CATEGORY_EMOJIS['Todas']}  {getCategoryLabel('Todas')}
                         </Text>
                         {selectedCategories.includes('Todas') && <Text style={styles.checkMark}>✓</Text>}
                     </TouchableOpacity>
@@ -252,7 +264,7 @@ export default function PlayersScreen() {
                             onPress={() => toggleCategory(cat)}
                         >
                             <Text style={[styles.catRowText, selectedCategories.includes(cat) && styles.catRowTextSelected]}>
-                                {CATEGORY_EMOJIS[cat] || '📁'}  {cat}
+                                {CATEGORY_EMOJIS[cat] || '📁'}  {getCategoryLabel(cat)}
                             </Text>
                             {selectedCategories.includes(cat) && <Text style={styles.checkMark}>✓</Text>}
                         </TouchableOpacity>
