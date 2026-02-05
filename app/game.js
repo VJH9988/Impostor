@@ -1,5 +1,5 @@
-import React, { useState, useEffect, useContext } from 'react';
-import { View, Text, TouchableOpacity, StyleSheet, Alert, ImageBackground } from 'react-native';
+import React, { useState, useEffect, useContext, useRef } from 'react';
+import { View, Text, TouchableOpacity, StyleSheet, Alert, ImageBackground, Animated, Easing } from 'react-native';
 import { useRouter } from 'expo-router';
 import gameData from './gameData';
 import { PlayersContext } from '../PlayersContext';
@@ -18,6 +18,7 @@ export default function GameScreen() {
   const [word, setWord] = useState('');
   const [showWord, setShowWord] = useState(false);
   const [revealed, setRevealed] = useState(false);
+  const flipAnimation = useRef(new Animated.Value(0)).current;
   
   const [gameStarted, setGameStarted] = useState(false);
   const [firstPlayerIndex, setFirstPlayerIndex] = useState(null);
@@ -73,6 +74,15 @@ export default function GameScreen() {
       }
     }
   }, []);
+
+  useEffect(() => {
+    Animated.timing(flipAnimation, {
+      toValue: showWord ? 180 : 0,
+      duration: 500,
+      easing: Easing.inOut(Easing.ease),
+      useNativeDriver: true,
+    }).start();
+  }, [flipAnimation, showWord]);
 
   const currentPlayer = players[currentPlayerIndex];
   const isImpostor = impostorIndices.includes(currentPlayerIndex);
@@ -161,16 +171,36 @@ export default function GameScreen() {
       <Text style={styles.title}>{i18n.t('gameTurn', { player: currentPlayer })}</Text>
 
       <TouchableOpacity
-        style={styles.revealArea}
+        style={styles.revealAreaWrapper}
         activeOpacity={1}
         onPressIn={revealIndividualWord}
         onPressOut={() => setShowWord(false)}
       >
-        <Text style={styles.word}>
-          {showWord 
-            ? (isImpostor ? i18n.t('gameYouAreImpostor') : word) 
-            : i18n.t('gameHoldToSeeWord')}
-        </Text>
+        <Animated.View
+          style={[
+            styles.revealArea,
+            {
+              transform: [
+                { perspective: 1000 },
+                {
+                  rotateY: flipAnimation.interpolate({
+                    inputRange: [0, 180],
+                    outputRange: ['0deg', '180deg'],
+                  }),
+                },
+              ],
+            },
+          ]}
+        >
+          <View style={styles.cardFace}>
+            <Text style={styles.word}>{i18n.t('gameHoldToSeeWord')}</Text>
+          </View>
+          <View style={[styles.cardFace, styles.cardBack]}>
+            <Text style={styles.word}>
+              {isImpostor ? i18n.t('gameYouAreImpostor') : word}
+            </Text>
+          </View>
+        </Animated.View>
       </TouchableOpacity>
 
       {revealed && (
@@ -193,20 +223,39 @@ const styles = StyleSheet.create({
   
   bigName: { color: '#4cd137', fontSize: 40, fontWeight: 'bold', textAlign: 'center' },
   
-  word: { color: '#fff', fontSize: 32, fontWeight: 'bold', marginBottom: 40, textAlign: 'center' },
+  word: { color: '#fff', fontSize: 32, fontWeight: 'bold', textAlign: 'center' },
   wordResult: { color: '#1e90ff', fontSize: 38, fontWeight: 'bold', textAlign: 'center' },
   
 
-  revealArea: { 
-    width: '100%', 
-    paddingVertical: 40, 
-    justifyContent: 'center', 
-    alignItems: 'center', 
-    borderWidth: 2, 
-    borderColor: '#777', 
-    borderRadius: 10, 
-    backgroundColor: 'rgba(50, 50, 50, 0.5)', 
-    marginBottom: 20 
+  revealAreaWrapper: {
+    width: '100%',
+    marginBottom: 20,
+  },
+  revealArea: {
+    width: '100%',
+    minHeight: 160,
+    paddingVertical: 40,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderWidth: 2,
+    borderColor: '#777',
+    borderRadius: 14,
+    backgroundColor: 'rgba(30, 30, 30, 0.7)',
+    shadowColor: '#1e90ff',
+    shadowOpacity: 0.3,
+    shadowRadius: 12,
+    shadowOffset: { width: 0, height: 6 },
+    elevation: 6,
+  },
+  cardFace: {
+    position: 'absolute',
+    width: '100%',
+    alignItems: 'center',
+    backfaceVisibility: 'hidden',
+    paddingHorizontal: 12,
+  },
+  cardBack: {
+    transform: [{ rotateY: '180deg' }],
   },
 
   button: { backgroundColor: '#1e90ff', padding: 15, borderRadius: 10, marginTop: 10, width: '80%', alignItems: 'center' },
