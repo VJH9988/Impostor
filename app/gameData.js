@@ -140,7 +140,10 @@ const gameData = {
     ],
     Deportes: ["Football", "Basketball", "Tennis", "Natation", "Volley-ball", "Boxe", "Golf", "Rugby", "Baseball", "Athlétisme", "Cyclisme", "Formule 1", "Ski", "Surf", "Karate", "Judo", "Ping Pong", "Badminton", "Escalade", "Patinage", "Hockey", "Water Polo", "Gymnastique", "Tir à l'arc", "Aviron", "Handball", "Escrime", "Équitation", "Snowboard", "Motocyclisme"],
     Profesiones: ["Docteur", "Pompier", "Policier", "Enseignant", "Cuisinier", "Astronaute", "Mécanicien", "Avocat", "Journaliste", "Acteur", "Chanteur", "Ingénieur", "Architecte", "Menuisier", "Électricien", "Plombier", "Coiffeur", "Jardinier", "Vétérinaire", "Pilote", "Hôtesse de l'air", "Serveur", "Peintre", "Juge", "Scientifique", "Programmeur", "Dentiste", "Photographe", "Mannequin", "Fermier"],
-    Comida: ["Pizza", "Hamburger", "Sushi", "Pasta", "Glace", "Chocolat", "Café", "Bièrre", "Vin", "Eau"],
+    Comida: ["Pizza", "Hamburger", "Sushi", "Pasta", "Glace", "Chocolat", "Café", "Bièrre", "Vin", "Eau",
+      "Hachis Parmentier", "Soupe", "Fromage", "Pain", "Omelette", "Croquettes", "Lasagne", "Burrito", "Hot Dog",
+      "Steak", "Poisson", "Fruits de Mer", "Riz", "Fruit", "Yogourt", "Gâteau", "Churros", "Jambon", "Empanada"
+    ],
     Animales: ["Lion", "Tigre", "Éléphant", "Girafe", "Chien", "Chat", "Souris", "Serpent", "Aigle", "Requin", "Baleine", "Pingouin", "Kangourou", "Singe", "Vache", "Cochon", "Cheval", "Poulet", "Grenouille", "Tortue", "Araignée", "Abeille", "Papillon", "Loup", "Ours", "Lapin", "Canard", "Hibou", "Crocodile", "Zèbre"],
     Transporte: ["Voiture", "Bus", "Train", "Avion", "Bicyclette", "Moto", "Bateau", "Sous-marin", "Hélicoptère", "Roquette", "Skateboard", "Taxi", "Camion", "Ambulance", "Camion de pompiers", "Voiture de police", "Tracteur", "Trottinette électrique", "Montgolfière", "Parachute", "Métro", "Tramway", "Croisière", "Jet ski", "Ascenseur", "Téléphérique"]
   },
@@ -165,7 +168,10 @@ const gameData = {
     ],
     Deportes: ["Futebol", "Basquete", "Tênis", "Natação", "Voleibol", "Boxe", "Golfe", "Rúgbi", "Beisebol", "Atletismo", "Ciclismo", "Fórmula 1", "Esqui", "Surfe", "Karate", "Judô", "Ping Pong", "Badminton", "Escalada", "Patinação", "Hoquei", "Polo Aquático", "Ginástica", "Tiro com Arco", "Remo", "Handebol", "Esgrima", "Equitação", "Snowboard", "Motociclismo"],
     Profesiones: ["Doutor", "Bombeiro", "Policial", "Professor", "Cozinheiro", "Astronauta", "Mecânico", "Advogado", "Jornalista", "Ator", "Cantor", "Engenheiro", "Arquiteto", "Carpinteiro", "Eletricista", "Encanador", "Barbeiro", "Jardineiro", "Veterinário", "Piloto", "Comissário de Bordo", "Garçom", "Pintor", "Juiz", "Cientista", "Programador", "Dentista", "Fotógrafo", "Modelo", "Fazendeiro"],
-    Comida: ["Pizza", "Hambúrguer", "Sushi", "Massa", "Sorvete", "Chocolate", "Café", "Cerveja", "Vinho", "Água"],
+    Comida: ["Pizza", "Hambúrguer", "Sushi", "Massa", "Sorvete", "Chocolate", "Café", "Cerveja", "Vinho", "Água",
+      "Escondidinho", "Sopa", "Queijo", "Pão", "Omelete", "Croquete", "Lasanha", "Burrito", "Hot Dog",
+      "Bife", "Peixe", "Frutos do Mar", "Arroz", "Fruta", "Iogurte", "Bolo", "Churros", "Presunto", "Empanada"
+    ],
     Animales: ["Leão", "Tigre", "Elefante", "Girafa", "Cachorro", "Gato", "Rato", "Serpente", "Águia", "Tubarão", "Baleia", "Pinguim", "Canguru", "Macaco", "Vaca", "Porco", "Cavalo", "Frango", "Sapo", "Tartaruga", "Aranha", "Abelha", "Borboleta", "Lobo", "Urso", "Coelho", "Pato", "Coruja", "Crocodilo", "Zebra"],
     Transporte: ["Carro", "Ônibus", "Trem", "Avião", "Bicicleta", "Moto", "Barco", "Submarino", "Helicóptero", "Foguete", "Skateboard", "Táxi", "Caminhão", "Ambulância", "Caminhão de Bombeiros", "Carro de Polícia", "Trator", "Patinete Elétrico", "Mongolfiera", "Paraquedas", "Metrô", "Tramway", "Cruzeiro", "Jet Ski", "Elevador", "Teleférico"]
   }
