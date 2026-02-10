@@ -168,8 +168,10 @@ export default function PlayersScreen() {
       </ScrollView>
 
       <View style={styles.configBox}>
-         <View style={styles.switchRow}>
-          <Text style={styles.headerTitle}>{i18n.t('impostors')}</Text>
+          {/* Título movido fuera del row para evitar problemas de flex en móvil */}
+          <Text style={styles.sectionTitle}>{i18n.t('impostors')}</Text>
+
+          <View style={styles.switchRow}>
              <Text style={styles.configLabel}>{i18n.t('randomImpostors')}</Text>
              <Switch 
                  value={isRandomImpostors}
@@ -177,22 +179,22 @@ export default function PlayersScreen() {
                  trackColor={{ false: "#767577", true: "#28a745" }}
                  thumbColor={isRandomImpostors ? "#fff" : "#f4f3f4"}
              />
-         </View>
-         
-         {!isRandomImpostors && (
-             <View style={styles.counterRow}>
-                 <Text style={styles.configLabel}>{i18n.t('amount')}</Text>
-                 <View style={styles.selector}>
-                    <TouchableOpacity style={styles.selectorBtn} onPress={() => setImpostors(Math.max(1, impostors - 1))}>
-                        <Text style={styles.selectorBtnText}>−</Text>
-                    </TouchableOpacity>
-                    <Text style={styles.selectorNumber}>{impostors}</Text>
-                    <TouchableOpacity style={styles.selectorBtn} onPress={() => setImpostors(Math.min(Math.max(1, players.length - 1), impostors + 1))}>
-                        <Text style={styles.selectorBtnText}>+</Text>
-                    </TouchableOpacity>
-                 </View>
-             </View>
-         )}
+          </View>
+          
+          {!isRandomImpostors && (
+              <View style={styles.counterRow}>
+                  <Text style={styles.configLabel}>{i18n.t('amount')}</Text>
+                  <View style={styles.selector}>
+                     <TouchableOpacity style={styles.selectorBtn} onPress={() => setImpostors(Math.max(1, impostors - 1))}>
+                         <Text style={styles.selectorBtnText}>−</Text>
+                     </TouchableOpacity>
+                     <Text style={styles.selectorNumber}>{impostors}</Text>
+                     <TouchableOpacity style={styles.selectorBtn} onPress={() => setImpostors(Math.min(Math.max(1, players.length - 1), impostors + 1))}>
+                         <Text style={styles.selectorBtnText}>+</Text>
+                     </TouchableOpacity>
+                  </View>
+              </View>
+          )}
       </View>
 
       <TouchableOpacity style={styles.mainButton} onPress={goToStep2}>
@@ -301,6 +303,9 @@ const styles = StyleSheet.create({
   
   stepContainer: { flex: 1 },
   headerTitle: { color: '#fff', fontSize: 28, marginBottom: 20, textAlign: 'center', fontWeight: 'bold' },
+  
+  // Nuevo estilo para el título dentro de la caja de configuración
+  sectionTitle: { color: '#fff', fontSize: 20, marginBottom: 15, textAlign: 'center', fontWeight: 'bold', textTransform: 'uppercase', letterSpacing: 1 },
 
   inputContainer: { flexDirection: 'row', marginBottom: 15 },
   input: { flex: 1, backgroundColor: 'rgba(34,34,34,0.9)', color: '#fff', padding: 12, borderTopLeftRadius: 8, borderBottomLeftRadius: 8, fontSize: 16, borderWidth: 1, borderColor: '#444' },
@@ -326,7 +331,9 @@ const styles = StyleSheet.create({
   infoText: { color: '#ddd', marginBottom: 10, fontSize: 16 },
 
   configBox: { backgroundColor: 'rgba(26,26,26,0.9)', padding: 15, borderRadius: 10, marginBottom: 20, borderWidth: 1, borderColor: '#444' },
+  
   switchRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  
   counterRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: 15 },
   configLabel: { color: '#fff', fontSize: 16, fontWeight: '600' },
   selector: { flexDirection: 'row', alignItems: 'center' },
