@@ -243,5 +243,115 @@ export const categories = {
       icon: '🚀',
       words: ["Auto", "Autobus", "Treno", "Aereo", "Bicicletta", "Moto", "Barca", "Sottomarino", "Elicottero", "Razzo", "Skateboard", "Taxi", "Camion", "Ambulanza", "Camion dei Pompieri", "Auto della Polizia", "Trattore", "Monopattino", "Mongolfiera", "Paracadute", "Metropolitana", "Tram", "Nave da Crociera", "Moto d'acqua", "Ascensore", "Funivia"]
     }
-  ]
-};
+  ],
+  fr: [
+    {
+      id: 'mix',
+      name: 'Mix Aléatoire',
+      icon: '🎲',
+      words: [
+        "CHAT", "TIGRE", "LION", "ÉLÉPHANT", "GIRAFE", "PINGOUIN", "DOLPHIN", "REQUIN", "AIGLE", "SERPENT",
+        "PIZZA", "HAMBURGER", "SUSHI", "PASTA", "GLACE", "CHOCOLAT", "CAFÉ", "BIÈRE", "VIN", "EAU",
+        "HÔPITAL", "ÉCOLE", "AÉROPORT", "CINÉMA", "BIBLIOTHÈQUE", "SALLE DE SPORT", "SUPERMARCHÉ", "RESTAURANT", "MUSÉE", "HÔTEL",
+        "VOITURE", "VÉLO", "AVION", "TRAIN", "BATEAU", "BUS", "MOTO", "HÉLICOPTÈRE", "ROQUETTE", "SOUS-MARIN",
+        "GUITARE", "PIANO", "BATTERIE", "VIOLON", "TROMPETTE", "MICROPHONE", "ENCEINTE", "CASQUE AUDIO", "CAMÉRA", "TÉLÉVISION",
+        "CHAUSSURE", "T-SHIRT", "PANTALON", "ROBE", "CHAPEAU", "LUNETTES", "MONTRE", "BAGUE", "COLLIER", "SAC À DOS",
+        "DOCTEUR", "POLICIER", "POMPIER", "ENSEIGNANT", "CUISINIER", "ASTRONAUTE", "PIRATE", "CLOWN", "MAGICIEN", "ROI",
+        "SOLEIL", "NEIGE", "PLUIE", "VENT", "FEU", "FORÊT", "DÉSERT", "ÎLE", "VOLCAN", "GROTTE",
+        "FANTÔME", "ZOMBIE", "VAMPIRE", "ROBOT", "ALIEN", "DRAGON", "UNICORNE", "SUPERHÉROS", "NINJA", "MOMIE",
+        "CHAISE", "LIT", "CANAPÉ", "PORTE", "FENÊTRE", "MIROIR", "CLÉ", "PIÈCE DE MONNAIE", "BILLET", "CARTE",
+        "BELLE-MÈRE", "POLITICIEN", "FOOTBALL", "BASKETBALL", "TENNIS", "NATATION", "VOLLEYBALL", "BOXE", "GOLF", "RUGBY", "BASEBALL",
+        "ATHLÉTISME", "CYCLISME", "FORMULE 1", "SKI", "SURF", "KARATE", "JUDO", "PING PONG", "BADMINTON", "ESCALADE", "PATINAGE",
+        "HOCKEY", "WATER POLO", "GYMNASTIQUE", "TIR À L'ARC", "AVIRON", "HANDBALL", "ESCRIME", "ÉQUITATION", "SNOWBOARD", "MOTOCYCLISME",
+        "MÉCANICIEN", "AVOCAT", "JOURNALISTE", "ACTEUR", "CHANTEUR", "INGÉNIEUR", "ARCHITECTE", "MENUISIER", "ÉLECTRICIEN", "PLOMBIER",
+        "COIFFEUR", "JARDINIER", "VÉTÉRINAIRE", "PILOTE", "HÔTESSE DE L'AIR", "SERVEUR", "PEINTRE", "JUGE", "SCIENTIFIQUE", "PROGRAMMEUR",
+        "DENTISTE", "PHOTOGRAPHE", "MANNEQUIN", "FERMIER",
+        ],
+      },
+      {
+        id: 'sports',
+        name: 'Sports',
+        icon: '⚽',
+        words: ["Football", "Basketball", "Tennis", "Natation", "Volley-ball", "Boxe", "Golf", "Rugby", "Baseball", "Athlétisme", "Cyclisme", "Formule 1", "Ski", "Surf", "Karate", "Judo", "Ping Pong", "Badminton", "Escalade", "Patinage", "Hockey", "Water Polo", "Gymnastique", "Tir à l'arc", "Aviron", "Handball", "Escrime", "Équitation", "Snowboard", "Motocyclisme"]
+      },
+      {
+        id: 'jobs',
+        name: 'Métiers',
+        icon: '💼',
+        words: ["Docteur", "Pompier", "Policier", "Enseignant", "Cuisinier", "Astronaute", "Mécanicien", "Avocat", "Journaliste", "Acteur", "Chanteur", "Ingénieur", "Architecte", "Menuisier", "Électricien", "Plombier", "Coiffeur", "Jardinier", "Vétérinaire", "Pilote", "Hôtesse de l'air", "Serveur", "Peintre", "Juge", "Scientifique", "Programmeur", "Dentiste", "Photographe", "Mannequin", "Fermier"]
+      },
+      {
+        id: 'food',
+        name: 'Nourriture',
+        icon: '🍔',
+        words: ["Pizza", "Hamburger", "Sushi", "Pasta", "Glace", "Chocolat", "Café", "Bièrre", "Vin", "Eau"]
+      },
+      {
+        id: 'animals',
+        name: 'Animaux',
+        icon: '🦁',
+        words: ["Lion", "Tigre", "Éléphant", "Girafe", "Chien", "Chat", "Souris", "Serpent", "Aigle", "Requin", "Baleine", "Pingouin", "Kangourou", "Singe", "Vache", "Cochon", "Cheval", "Poulet", "Grenouille", "Tortue", "Araignée", "Abeille", "Papillon", "Loup", "Ours", "Lapin", "Canard", "Hibou", "Crocodile", "Zèbre"],
+      },
+      {
+        id: 'transport',
+        name: 'Transport',
+        icon: '🚀',
+        words: ["Voiture", "Bus", "Train", "Avion", "Bicyclette", "Moto", "Bateau", "Sous-marin", "Hélicoptère", "Roquette", "Skateboard", "Taxi", "Camion", "Ambulance", "Camion de pompiers", "Voiture de police", "Tracteur", "Trottinette électrique", "Montgolfière", "Parachute", "Métro", "Tramway", "Croisière", "Jet ski", "Ascenseur", "Téléphérique"]
+      },
+    ],
+    pr: [
+      {
+        id: 'mix',
+        name: 'Mix Aleatório',
+        icon: '🎲',
+        words: [
+          "GATO", "TIGRE", "LEÃO", "ELEFANTE", "GIRAFA", "PINGUIM", "DOLPHIN", "TUBARÃO", "ÁGUIA", "SERPENTE",
+          "PIZZA", "HAMBÚRGUER", "SUSHI", "MASSA", "SORVETE", "CHOCOLATE", "CAFÉ", "CERVEJA", "VINHO", "ÁGUA",
+          "HOSPITAL", "ESCOLA", "AEROPORTO", "CINEMA", "BIBLIOTECA", "ACADEMIA", "SUPERMERCADO", "RESTAURANTE", "MUSEU", "HOTEL",
+          "CARRO", "BICICLETA", "AVIÃO", "TREM", "BARCO", "ÔNIBUS", "MOTO", "HELICÓPTERO", "Foguete", "SUBMARINO",
+          "VIOLÃO", "PIANO", "BATERIA", "VIOLINO", "TROMPETE", "MICROFONE", "ALTO-FALANTE", "FONE DE OUVIDO", "CÂMERA", "TELEVISÃO",
+          "SAPATO", "CAMISETA", "CALÇA", "VESTIDO", "CHAPÉU", "ÓCULOS", "RELÓGIO", "ANEL", "COLAR", "MOCHILA",
+          "DOUTOR", "POLICIAL", "BOMBEIRO", "PROFESSOR", "COZINHEIRO", "ASTRONAUTA", "PIRATA", "PALHAÇO", "MÁGICO", "REI",
+          "SOL", "NEVE", "CHUVA", "VENTO", "FOGO", "FLORESTA", "DESERTO", "ILHA", "VULCÃO", "CAVERNA",
+          "FANTASMA", "ZUMBI", "VAMPIRO", "ROBÔ", "ALIENÍGENA", "DRAGÃO", "UNICÓRNIO", "SUPER-HERÓI", "NINJA", "MÚMIA",
+          "CADEIRA", "CAMA", "SOFÁ", "PORTA", "JANELA", "ESPELHO", "CHAVE", "MOEDA", "NOTA", "MAPA",
+          "SOGRA", "POLÍTICO", "FUTEBOL", "BASQUETE", "TÊNIS", "NATAÇÃO", "VOLEIBOL", "BOXE", "GOLFE", "RÚGBI", "BEISEBOL",
+          "ATLETISMO", "CICLISMO", "FÓRMULA 1", "ESQUI", "SURFE", "KARATE", "JUDÔ", "PING PONG", "BADMINTON", "ESCALADA", "PATINAÇÃO",
+          "HOQUEI", "POLO AQUÁTICO", "GINÁSTICA", "TIRO COM ARCO", "REMO", "HANDEBOL", "ESGRIMA", "EQUITACÃO", "SNOWBOARD", "MOTOCICLISMO",
+          "MECÂNICO", "ADVOGADO", "JORNALISTA", "ATOR", "CANTOR", "ENGENHEIRO", "ARQUITETO", "CARPINTEIRO", "ELETRICISTA", "ENCANADOR",
+          "BARBEIRO", "JARDINEIRO", "VETERINÁRIO", "PILOTO", "COMISSÁRIO DE BORDO", "GARÇOM", "PINTOR", "JUIZ", "CIENTISTA", "PROGRAMADOR",
+          "DENTISTA", "FOTÓGRAFO", "MODELO", "FAZENDEIRO"
+        ],
+        },
+        {
+          id: 'sports',
+          name: 'Esportes',
+          icon: '⚽',
+          words: ["Futebol", "Basquete", "Tênis", "Natação", "Voleibol", "Boxe", "Golfe", "Rúgbi", "Beisebol", "Atletismo", "Ciclismo", "Fórmula 1", "Esqui", "Surfe", "Karate", "Judô", "Ping Pong", "Badminton", "Escalada", "Patinação", "Hoquei", "Polo Aquático", "Ginástica", "Tiro com Arco", "Remo", "Handebol", "Esgrima", "Equitação", "Snowboard", "Motociclismo"]
+        },
+        {
+          id: 'jobs',
+          name: 'Profissões',
+          icon: '💼',
+          words: ["Doutor", "Bombeiro", "Policial", "Professor", "Cozinheiro", "Astronauta", "Mecânico", "Advogado", "Jornalista", "Ator", "Cantor", "Engenheiro", "Arquiteto", "Carpinteiro", "Eletricista", "Encanador", "Barbeiro", "Jardineiro", "Veterinário", "Piloto", "Comissário de Bordo", "Garçom", "Pintor", "Juiz", "Cientista", "Programador", "Dentista", "Fotógrafo", "Modelo", "Fazendeiro"]
+        },
+        {
+          id: 'food',
+          name: 'Comida',
+          icon: '🍔',
+          words: ["Pizza", "Hambúrguer", "Sushi", "Massa", "Sorvete", "Chocolate", "Café", "Cerveja", "Vinho", "Água"]
+        },
+        {
+          id: 'animals',
+          name: 'Animais',
+          icon: '🦁',
+          words: ["Leão", "Tigre", "Elefante", "Girafa", "Cachorro", "Gato", "Rato", "Serpente", "Águia", "Tubarão", "Baleia", "Pinguim", "Canguru", "Macaco", "Vaca", "Porco", "Cavalo", "Frango", "Sapo", "Tartaruga", "Aranha", "Abelha", "Borboleta", "Lobo", "Urso", "Coelho", "Pato", "Coruja", "Crocodilo", "Zebra"],
+         },
+         {
+          id: 'transport',
+          name: 'Transporte',
+          icon: '🚀',
+          words: ["Carro", "Ônibus", "Trem", "Avião", "Bicicleta", "Moto", "Barco", "Submarino", "Helicóptero", "Foguete", "Skateboard", "Táxi", "Caminhão", "Ambulância", "Caminhão de Bombeiros", "Carro de Polícia", "Trator", "Patinete Elétrico", "Mongolfiera", "Paraquedas", "Metrô", "Tramway", "Cruzeiro", "Jet Ski", "Elevador", "Teleférico"]
+         }
+       ]
+        };
