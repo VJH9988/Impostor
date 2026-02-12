@@ -1,6 +1,7 @@
-import React, { useState, useContext } from 'react';
+import React, { useState, useContext, useEffect } from 'react';
 import { View, Text, TextInput, TouchableOpacity, StyleSheet, ScrollView, Alert, Switch, ImageBackground, Image } from 'react-native';
 import { useRouter } from 'expo-router';
+import * as NavigationBar from 'expo-navigation-bar'; // <--- IMPORT AÑADIDO
 import { PlayersContext } from '../PlayersContext';
 import gameData from './gameData';
 import i18n from '../app/translations';
@@ -46,6 +47,23 @@ export default function PlayersScreen() {
   const [name, setName] = useState('');
   const [customInput, setCustomInput] = useState(''); 
   const [editingIndex, setEditingIndex] = useState(null);
+
+  // --- EFECTO PARA OCULTAR BARRA DE NAVEGACIÓN (PANTALLA COMPLETA) ---
+  useEffect(() => {
+    const enableImmersiveMode = async () => {
+      try {
+        // Oculta la barra de navegación (botones inferiores)
+        await NavigationBar.setVisibilityAsync('hidden');
+        // Hace que aparezcan si deslizas desde el borde y luego se oculten
+        await NavigationBar.setBehaviorAsync('overlay-swipe');
+      } catch (error) {
+        console.log("Error configurando navigation bar:", error);
+      }
+    };
+
+    enableImmersiveMode();
+  }, []);
+  // ------------------------------------------------------------------
 
   const localeData = gameData[i18n.locale] || gameData.es;
   const availableCategories = Object.keys(localeData).filter(key => key !== 'Palabras');
@@ -304,7 +322,7 @@ const styles = StyleSheet.create({
   stepContainer: { flex: 1 },
   headerTitle: { color: '#fff', fontSize: 28, marginBottom: 20, textAlign: 'center', fontWeight: 'bold' },
   
-  // Nuevo estilo para el título dentro de la caja de configuración
+  // Estilo ajustado para el título del cuadro de configuración
   sectionTitle: { color: '#fff', fontSize: 20, marginBottom: 15, textAlign: 'center', fontWeight: 'bold', textTransform: 'uppercase', letterSpacing: 1 },
 
   inputContainer: { flexDirection: 'row', marginBottom: 15 },
@@ -332,6 +350,7 @@ const styles = StyleSheet.create({
 
   configBox: { backgroundColor: 'rgba(26,26,26,0.9)', padding: 15, borderRadius: 10, marginBottom: 20, borderWidth: 1, borderColor: '#444' },
   
+  // Ajuste para separar textos del switch
   switchRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   
   counterRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: 15 },
