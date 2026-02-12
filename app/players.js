@@ -65,7 +65,7 @@ export default function PlayersScreen() {
   }, []);
   // ------------------------------------------------------------------
 
-  const localeData = gameData[i18n.locale] || gameData.es;
+  const localeData = gameData[i18n.locale] || gameData.en;
   const availableCategories = Object.keys(localeData).filter(key => key !== 'Palabras');
   const getCategoryLabel = (category) => i18n.t(CATEGORY_LABELS[category] || category);
 
