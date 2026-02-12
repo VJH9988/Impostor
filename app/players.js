@@ -48,7 +48,7 @@ export default function PlayersScreen() {
   const [customInput, setCustomInput] = useState(''); 
   const [editingIndex, setEditingIndex] = useState(null);
 
-  // --- EFECTO PARA OCULTAR BARRA DE NAVEGACIÓN (PANTALLA COMPLETA) ---
+
   useEffect(() => {
     const enableImmersiveMode = async () => {
       try {
@@ -89,14 +89,15 @@ export default function PlayersScreen() {
   };
 
   const handlePlayerAction = () => {
-    if (!name.trim()) return;
+    const trimmedName = name.trim().slice(0,25);
+    if (!trimmedName) return;
     if (editingIndex !== null) {
       const updatedPlayers = [...players];
-      updatedPlayers[editingIndex] = name.trim();
+      updatedPlayers[editingIndex] = trimmedName;
       setPlayers(updatedPlayers);
       setEditingIndex(null);
     } else {
-      setPlayers([...players, name.trim()]);
+      setPlayers([...players, trimmedName]);
     }
     setName('');
   };
@@ -151,7 +152,7 @@ export default function PlayersScreen() {
         <TextInput
           style={styles.input}
           value={name}
-          onChangeText={setName}
+          onChangeText={text => setName(text.slice(0,25))}
           placeholder={editingIndex !== null ? i18n.t('editing') : i18n.t('addPlayerPlaceholder')}
           placeholderTextColor="#aaa"
           onSubmitEditing={handlePlayerAction}
@@ -186,7 +187,6 @@ export default function PlayersScreen() {
       </ScrollView>
 
       <View style={styles.configBox}>
-          {/* Título movido fuera del row para evitar problemas de flex en móvil */}
           <Text style={styles.sectionTitle}>{i18n.t('impostors')}</Text>
 
           <View style={styles.switchRow}>
@@ -322,7 +322,7 @@ const styles = StyleSheet.create({
   stepContainer: { flex: 1 },
   headerTitle: { color: '#fff', fontSize: 28, marginBottom: 20, textAlign: 'center', fontWeight: 'bold' },
   
-  // Estilo ajustado para el título del cuadro de configuración
+
   sectionTitle: { color: '#fff', fontSize: 20, marginBottom: 15, textAlign: 'center', fontWeight: 'bold', textTransform: 'uppercase', letterSpacing: 1 },
 
   inputContainer: { flexDirection: 'row', marginBottom: 15 },
@@ -350,7 +350,7 @@ const styles = StyleSheet.create({
 
   configBox: { backgroundColor: 'rgba(26,26,26,0.9)', padding: 15, borderRadius: 10, marginBottom: 20, borderWidth: 1, borderColor: '#444' },
   
-  // Ajuste para separar textos del switch
+
   switchRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   
   counterRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: 15 },

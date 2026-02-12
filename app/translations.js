@@ -2,14 +2,13 @@ import { I18n } from 'i18n-js';
 import { use } from 'react';
 
 const translations = {
-  // 🇪🇸 ESPAÑOL
   es: {
-    // Pantalla Inicio
+
     newGame: 'NUEVA PARTIDA',
     impostor: 'IMPOSTOR',
     whoIs: '¿Quién oculta su identidad?',
     
-    // Pantalla Jugadores
+
     selectPlayers: 'Añadir Jugadores',
     addPlayerPlaceholder: 'Nombre del jugador...',
     add: 'Añadir',
@@ -22,7 +21,7 @@ const translations = {
     amount: 'Cantidad',
     playersTitle: 'Jugadores',
     
-    // Pantalla Categorías
+
     categoriesTitle: 'Selección de categorías',
     selectCategory: 'Elige una Categoría',
     useCustomWords : 'Usar mis propias palabras',
@@ -45,7 +44,7 @@ const translations = {
     error: 'Error',
     impostorCountError: 'No puede haber %{count} impostores con %{players} jugadores.',
 
-    // Pantalla Juego
+
     gameNoPlayers: 'Error: Sin jugadores',
     gamePlayerStarts: 'El jugador que empieza es:',
     gameUnknownImpostors: '(Nº de impostores desconocido...)',
