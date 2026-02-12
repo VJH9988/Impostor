@@ -47,7 +47,7 @@ export default function GameScreen() {
 
       let availableWords = [];
 
-      const localeData = gameData[i18n.locale] || gameData.es;
+      const localeData = gameData[i18n.locale] || gameData.en;
 
       if (useCustomWords && customWords.length > 0) {
         availableWords = customWords;

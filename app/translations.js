@@ -1,5 +1,5 @@
 import { I18n } from 'i18n-js';
-import { use } from 'react';
+import { NativeModules, Platform } from 'react-native';
 
 const translations = {
   es: {
@@ -372,8 +372,29 @@ const translations = {
 
 const i18n = new I18n(translations);
 
-// Configuración manual: Español por defecto
-i18n.locale = 'es'; 
+const defaultLocale = 'en';
+const supportedLocales = Object.keys(translations);
+
+const detectDeviceLocale = () => {
+  const localeFromIntl = global?.Intl?.DateTimeFormat?.().resolvedOptions?.().locale;
+  const localeFromNavigator = global?.navigator?.language;
+  const localeFromAndroid = NativeModules?.I18nManager?.localeIdentifier;
+  const localeFromIos = NativeModules?.SettingsManager?.settings?.AppleLocale
+    || NativeModules?.SettingsManager?.settings?.AppleLanguages?.[0];
+
+  const resolvedLocale = localeFromIntl || localeFromNavigator || (Platform.OS === 'android' ? localeFromAndroid : localeFromIos);
+
+  if (!resolvedLocale || typeof resolvedLocale !== 'string') {
+    return defaultLocale;
+  }
+
+  const [languageCode] = resolvedLocale.replace('_', '-').toLowerCase().split('-');
+
+  return supportedLocales.includes(languageCode) ? languageCode : defaultLocale;
+};
+
+i18n.locale = detectDeviceLocale();
+i18n.defaultLocale = defaultLocale;
 i18n.enableFallback = true;
 
 export default i18n;
