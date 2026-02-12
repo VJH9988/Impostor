@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { View, Text, TouchableOpacity, StyleSheet, ImageBackground, Image, StatusBar, Modal } from 'react-native';
+import {View,Text,TouchableOpacity,StyleSheet,ImageBackground,Image,StatusBar,Modal,ScrollView} from 'react-native';
 import { useRouter } from 'expo-router';
-import i18n from '../app/translations.js'; 
+import i18n from '../app/translations.js';
 
 const bgImage = require('../assets/images/backgroundimposter.jpg');
-const logoIcon = require('../assets/images/icon.png'); 
+const logoIcon = require('../assets/images/icon.png');
 
 export default function HomeScreen() {
   const router = useRouter();
@@ -12,17 +12,18 @@ export default function HomeScreen() {
   const [locale, setLocale] = useState(i18n.locale);
   const [modalVisible, setModalVisible] = useState(false);
 
-
   const languages = [
     { code: 'es', label: 'Español', flag: '🇪🇸' },
     { code: 'en', label: 'English', flag: '🇬🇧' },
     { code: 'de', label: 'Deutsch', flag: '🇩🇪' },
     { code: 'it', label: 'Italiano', flag: '🇮🇹' },
-    { code : 'fr', label: 'Français', flag: '🇫🇷' },
-    { code : 'pt', label: 'Português', flag: '🇵🇹' },
-    { code : 'ja', label: '日本語', flag: '🇯🇵' }
+    { code: 'fr', label: 'Français', flag: '🇫🇷' },
+    { code: 'pt', label: 'Português', flag: '🇵🇹' },
+    { code: 'ja', label: '日本語', flag: '🇯🇵' },
+    { code: 'ko', label: '한국어', flag: '🇰🇷' },
+    { code: 'zh', label: '中文', flag: '🇨🇳' },
+    { code: 'ru', label: 'Русский', flag: '🇷🇺' },
   ];
-
 
   const changeLanguage = (lang) => {
     i18n.locale = lang;
@@ -36,10 +37,9 @@ export default function HomeScreen() {
 
       <ImageBackground source={bgImage} style={styles.background} resizeMode="cover">
         <View style={styles.overlay}>
-          
 
-          <TouchableOpacity 
-            style={styles.langButtonTop} 
+          <TouchableOpacity
+            style={styles.langButtonTop}
             onPress={() => setModalVisible(true)}
             activeOpacity={0.7}
           >
@@ -54,7 +54,6 @@ export default function HomeScreen() {
             <Text style={styles.subtitle}>{i18n.t('whoIs')}</Text>
           </View>
 
- 
           <View style={styles.bottomContainer}>
             <TouchableOpacity
               style={styles.startButton}
@@ -67,49 +66,66 @@ export default function HomeScreen() {
             <Text style={styles.versionText}>v1.0</Text>
           </View>
 
-          {/* --- MENU DESPLEGABLE (MODAL) --- */}
+          {/* -------- MODAL IDIOMAS -------- */}
           <Modal
             animationType="fade"
             transparent={true}
             visible={modalVisible}
             onRequestClose={() => setModalVisible(false)}
           >
-            {/* Fondo oscuro al tocar fuera cierra el modal */}
-            <TouchableOpacity 
-              style={styles.modalOverlay} 
-              activeOpacity={1} 
+            <TouchableOpacity
+              style={styles.modalOverlay}
+              activeOpacity={1}
               onPress={() => setModalVisible(false)}
             >
-              <View style={styles.modalContent}>
+              {/* Evita que se cierre al tocar dentro */}
+              <TouchableOpacity
+                activeOpacity={1}
+                style={styles.modalContent}
+                onPress={() => {}}
+              >
                 <Text style={styles.modalTitle}>Idioma / Language</Text>
-                
-                {languages.map((lang) => (
-                  <TouchableOpacity 
-                    key={lang.code} 
-                    style={[
-                      styles.languageOption, 
-                      locale === lang.code && styles.languageOptionActive
-                    ]}
-                    onPress={() => changeLanguage(lang.code)}
-                  >
-                    <Text style={styles.flag}>{lang.flag}</Text>
-                    <Text style={[
-                      styles.langName,
-                      locale === lang.code && styles.langNameActive
-                    ]}>{lang.label}</Text>
-                    
-                    {/* Tick de confirmación si está seleccionado */}
-                    {locale === lang.code && <Text style={styles.checkMark}>✓</Text>}
-                  </TouchableOpacity>
-                ))}
 
-                <TouchableOpacity 
-                  style={styles.closeButton} 
+                <ScrollView
+                  style={styles.scrollContainer}
+                  contentContainerStyle={{ paddingBottom: 10 }}
+                  showsVerticalScrollIndicator={true}
+                >
+                  {languages.map((lang) => (
+                    <TouchableOpacity
+                      key={lang.code}
+                      style={[
+                        styles.languageOption,
+                        locale === lang.code && styles.languageOptionActive
+                      ]}
+                      onPress={() => changeLanguage(lang.code)}
+                    >
+                      <Text style={styles.flag}>{lang.flag}</Text>
+
+                      <Text
+                        style={[
+                          styles.langName,
+                          locale === lang.code && styles.langNameActive
+                        ]}
+                      >
+                        {lang.label}
+                      </Text>
+
+                      {locale === lang.code && (
+                        <Text style={styles.checkMark}>✓</Text>
+                      )}
+                    </TouchableOpacity>
+                  ))}
+                </ScrollView>
+
+                <TouchableOpacity
+                  style={styles.closeButton}
                   onPress={() => setModalVisible(false)}
                 >
                   <Text style={styles.closeButtonText}>Cancelar</Text>
                 </TouchableOpacity>
-              </View>
+
+              </TouchableOpacity>
             </TouchableOpacity>
           </Modal>
 
@@ -122,21 +138,19 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: { flex: 1 },
   background: { flex: 1, width: '100%', height: '100%' },
-  
-  // Overlay oscuro para que se lea bien el texto
+
   overlay: {
     flex: 1,
-    backgroundColor: 'rgba(19, 27, 46, 0.85)', 
+    backgroundColor: 'rgba(19, 27, 46, 0.85)',
     justifyContent: 'space-between',
     alignItems: 'center',
     paddingVertical: 60,
     paddingHorizontal: 20,
   },
-  
-  // --- BOTÓN IDIOMA SUPERIOR ---
+
   langButtonTop: {
     position: 'absolute',
-    top: 50, // Ajusta esto si tapa el notch en tu móvil
+    top: 50,
     right: 20,
     backgroundColor: 'rgba(255,255,255,0.1)',
     paddingVertical: 8,
@@ -152,8 +166,8 @@ const styles = StyleSheet.create({
     fontSize: 14,
   },
 
-  // --- HEADER ---
   headerContainer: { alignItems: 'center', marginTop: 60 },
+
   logo: {
     width: 140,
     height: 140,
@@ -162,6 +176,7 @@ const styles = StyleSheet.create({
     borderWidth: 2,
     borderColor: 'rgba(255,255,255,0.1)',
   },
+
   title: {
     color: '#fff',
     fontSize: 42,
@@ -172,8 +187,9 @@ const styles = StyleSheet.create({
     textShadowOffset: { width: -1, height: 1 },
     textShadowRadius: 10,
   },
+
   subtitle: {
-    color: '#4cd137', // Verde neón
+    color: '#4cd137',
     fontSize: 16,
     fontWeight: '600',
     marginTop: 5,
@@ -182,10 +198,14 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase',
   },
 
-  // --- BOTONES INFERIORES ---
-  bottomContainer: { width: '100%', alignItems: 'center', marginBottom: 20 },
+  bottomContainer: {
+    width: '100%',
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+
   startButton: {
-    backgroundColor: '#1e90ff', // Azul vibrante
+    backgroundColor: '#1e90ff',
     paddingVertical: 18,
     width: '100%',
     borderRadius: 15,
@@ -198,6 +218,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: 'rgba(255,255,255,0.2)',
   },
+
   startButtonText: {
     color: '#fff',
     fontSize: 20,
@@ -205,35 +226,42 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase',
     letterSpacing: 2,
   },
+
   versionText: {
     color: '#555',
     marginTop: 20,
     fontSize: 12,
   },
 
-  // --- ESTILOS DEL MODAL (DESPLEGABLE) ---
   modalOverlay: {
     flex: 1,
-    backgroundColor: 'rgba(0,0,0,0.8)', // Fondo muy oscuro detrás del menú
+    backgroundColor: 'rgba(0,0,0,0.8)',
     justifyContent: 'center',
     alignItems: 'center',
   },
+
   modalContent: {
     width: '85%',
-    backgroundColor: '#2d3436', // Gris oscuro elegante
+    backgroundColor: '#2d3436',
     borderRadius: 20,
     padding: 24,
     borderWidth: 1,
-    borderColor: '#4cd137', // Borde verde neón (temática juego)
+    borderColor: '#4cd137',
     elevation: 20,
+    maxHeight: '70%', // 🔥 IMPORTANTE para activar el scroll
   },
+
+  scrollContainer: {
+    marginVertical: 10,
+  },
+
   modalTitle: {
     color: '#fff',
     fontSize: 20,
     fontWeight: 'bold',
-    marginBottom: 20,
     textAlign: 'center',
   },
+
   languageOption: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -243,16 +271,44 @@ const styles = StyleSheet.create({
     marginBottom: 8,
     backgroundColor: 'rgba(255,255,255,0.05)',
   },
+
   languageOptionActive: {
-    backgroundColor: 'rgba(76, 209, 55, 0.2)', // Fondo verde suave al seleccionar
+    backgroundColor: 'rgba(76, 209, 55, 0.2)',
     borderColor: '#4cd137',
     borderWidth: 1,
   },
-  flag: { fontSize: 24, marginRight: 15 },
-  langName: { color: '#ccc', fontSize: 16, flex: 1 },
-  langNameActive: { color: '#fff', fontWeight: 'bold' },
-  checkMark: { color: '#4cd137', fontWeight: 'bold', fontSize: 18 },
-  
-  closeButton: { marginTop: 15, alignItems: 'center', padding: 10 },
-  closeButtonText: { color: '#ff6b6b', fontSize: 16, fontWeight: '600' },
+
+  flag: {
+    fontSize: 24,
+    marginRight: 15,
+  },
+
+  langName: {
+    color: '#ccc',
+    fontSize: 16,
+    flex: 1,
+  },
+
+  langNameActive: {
+    color: '#fff',
+    fontWeight: 'bold',
+  },
+
+  checkMark: {
+    color: '#4cd137',
+    fontWeight: 'bold',
+    fontSize: 18,
+  },
+
+  closeButton: {
+    marginTop: 10,
+    alignItems: 'center',
+    padding: 10,
+  },
+
+  closeButtonText: {
+    color: '#ff6b6b',
+    fontSize: 16,
+    fontWeight: '600',
+  },
 });
