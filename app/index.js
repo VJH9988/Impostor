@@ -5,25 +5,24 @@ import i18n from '../app/translations.js';
 
 const bgImage = require('../assets/images/backgroundimposter.jpg');
 const logoIcon = require('../assets/images/icon.png');
+const languages = [
+  { code: 'es', label: 'Español', flag: '🇪🇸' },
+  { code: 'en', label: 'English', flag: '🇬🇧' },
+  { code: 'de', label: 'Deutsch', flag: '🇩🇪' },
+  { code: 'it', label: 'Italiano', flag: '🇮🇹' },
+  { code: 'fr', label: 'Français', flag: '🇫🇷' },
+  { code: 'pt', label: 'Português', flag: '🇵🇹' },
+  { code: 'ja', label: '日本語', flag: '🇯🇵' },
+  { code: 'ko', label: '한국어', flag: '🇰🇷' },
+  { code: 'zh', label: '中文', flag: '🇨🇳' },
+  { code: 'ru', label: 'Русский', flag: '🇷🇺' },
+];
 
 export default function HomeScreen() {
   const router = useRouter();
 
   const [locale, setLocale] = useState(i18n.locale);
   const [modalVisible, setModalVisible] = useState(false);
-
-  const languages = [
-    { code: 'es', label: 'Español', flag: '🇪🇸' },
-    { code: 'en', label: 'English', flag: '🇬🇧' },
-    { code: 'de', label: 'Deutsch', flag: '🇩🇪' },
-    { code: 'it', label: 'Italiano', flag: '🇮🇹' },
-    { code: 'fr', label: 'Français', flag: '🇫🇷' },
-    { code: 'pt', label: 'Português', flag: '🇵🇹' },
-    { code: 'ja', label: '日本語', flag: '🇯🇵' },
-    { code: 'ko', label: '한국어', flag: '🇰🇷' },
-    { code: 'zh', label: '中文', flag: '🇨🇳' },
-    { code: 'ru', label: 'Русский', flag: '🇷🇺' },
-  ];
 
   const changeLanguage = (lang) => {
     i18n.locale = lang;
