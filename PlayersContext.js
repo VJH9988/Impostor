@@ -14,6 +14,9 @@ export const PlayersProvider = ({ children }) => {
   const [customWords, setCustomWords] = useState([]); 
   const [useCustomWords, setUseCustomWords] = useState(false); 
   
+  const [isOracleActive, setIsOracleActive] = useState(false);
+  const [isHunterActive, setIsHunterActive] = useState(false);
+  
   const reorderPlayers = (fromIndex, toIndex) => {
     if (toIndex < 0 || toIndex >= players.length) return;
 
@@ -31,7 +34,9 @@ export const PlayersProvider = ({ children }) => {
         isRandomImpostors, setIsRandomImpostors,
         customWords, setCustomWords,
         useCustomWords, setUseCustomWords,
-        reorderPlayers
+        reorderPlayers,
+        isOracleActive, setIsOracleActive,
+        isHunterActive, setIsHunterActive
     }}>
       {children}
     </PlayersContext.Provider>

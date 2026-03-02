@@ -28,6 +28,9 @@ const languages = [
   { code: 'ko', label: '한국어', flag: '🇰🇷' },
   { code: 'zh', label: '中文', flag: '🇨🇳' },
   { code: 'ru', label: 'Русский', flag: '🇷🇺' },
+  { code: 'es-MX', label: 'Español Latino', flag: '🇲🇽' },
+  { code: 'hi', label: 'हिन्दी', flag: '🇮🇳' },
+
 ];
 
 export default function HomeScreen() {

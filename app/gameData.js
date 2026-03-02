@@ -205,7 +205,91 @@ const gameData = {
     Profesiones: ["Врач", "Пожарный", "Полицейский", "Учитель", "Повар", "Астронавт", "Механик", "Юрист", "Журналист", "Актёр", "Певец", "Инженер", "Архитектор", "Плотник", "Электрик", "Сантехник", "Парикмахер", "Садовник", "Ветеринар", "Пилот", "Стюардесса", "Официант", "Художник", "Судья", "Учёный", "Программист", "Стоматолог", "Фотограф", "Модельер", "Фермер"],
     Comida: ["Пицца", "Гамбургер", "Суши", "Паста", "Мороженое", "Шоколад", "Кофе", "Пиво", "Вино", "Вода", "Дория", "Суп", "Сыр", "Хлеб", "Омлет", "Котлета", "Лазанья", "Буррито", "Хот-дог", "Стейк", "Рыба", "Морепродукты", "Рис", "Фрукты", "Йогурт", "Торт", "Чуррос", "Ветчина"],
     Animales: ["Лев", "Тигр", "Слон", "Жираф", "Собака", "Кошка", "Мышь", "Змея", "Орёл", "Акула", "Кит", "Пингвин", "Кенгуру", "Обезьяна", "Корова", "Свинья", "Лошадь", "Курица", "Лягушка", "Черепаха", "Паук", "Пчела", "Бабочка", "Волк", "Медведь", "Кролик", "Утка", "Сова", "Крокодил", "Зебра"],
+  },
+  es_mx: {
+    Palabras: [
+      "GATO", "TIGRE", "LEÓN", "ELEFANTE", "JIRAFA", "PINGÜINO", "DELFÍN", "TIBURÓN", "ÁGUILA", "SERPIENTE",
+      "PIZZA", "HAMBURGUESA", "SUSHI", "PASTA", "HELADO", "CHOCOLATE", "CAFÉ", "CERVEZA", "VINO", "AGUA",
+      "HOSPITAL", "ESCUELA", "AEROPUERTO", "CINE", "BIBLIOTECA", "GIMNASIO", "SUPERMERCADO", "RESTAURANTE", "MUSEO", "HOTEL",
+      "CARRO", "BICICLETA", "AVIÓN", "TREN", "BARCO", "AUTOBÚS", "MOTO", "HELICÓPTERO", "COHETE", "SUBMARINO",
+      "GUITARRA", "PIANO", "BATERÍA", "VIOLÍN", "TROMPETA", "MICRÓFONO", "BOCINA", "AUDÍFONOS", "CÁMARA", "TELEVISIÓN",
+      "ZAPATO", "PLAYERA", "PANTALÓN", "VESTIDO", "SOMBRERO", "LENTES", "RELOJ", "ANILLO", "COLLAR", "MOCHILA",
+      "MÉDICO", "POLICÍA", "BOMBERO", "PROFESOR", "COCINERO", "ASTRONAUTA", "PIRATA", "PAYASO", "MAGO", "REY",
+      "SOL", "NIEVE", "LLUVIA", "VIENTO", "FUEGO", "BOSQUE", "DESIERTO", "ISLA", "VOLCÁN", "CUEVA",
+      "FANTASMA", "ZOMBIE", "VAMPIRO", "ROBOT", "ALIENÍGENA", "DRAGÓN", "UNICORNIO", "SUPERHÉROE", "NINJA", "MOMIA",
+      "SILLA", "CAMA", "SOFÁ", "PUERTA", "VENTANA", "ESPEJO", "LLAVE", "MONEDA", "BILLETE", "MAPA",
+      "SUEGRA", "POLÍTICO", "FÚTBOL", "BÁSQUETBOL", "TENIS", "NATACIÓN", "VOLEIBOL", "BOXEO", "GOLF", "RUGBY", "BÉISBOL",
+      "ATLETISMO", "CICLISMO", "FÓRMULA 1", "ESQUÍ", "SURF", "KARATE", "JUDO", "PING PONG", "BÁDMINTON", "ESCALADA", "PATINAJE",
+      "HOCKEY", "WATERPOLO", "GIMNASIA", "TIRO CON ARCO", "REMO", "BALONMANO", "ESGRIMA", "EQUITACIÓN", "SNOWBOARD", "MOTOCICLISMO",
+      "MECÁNICO", "ABOGADO", "PERIODISTA", "ACTOR", "CANTANTE", "INGENIERO", "ARQUITECTO", "CARPINTERO", "ELECTRICISTA", "PLOMERO",
+      "PELUQUERO", "JARDINERO", "VETERINARIO", "PILOTO", "SOBRECARGO", "MESERO", "PINTOR", "JUEZ", "CIENTÍFICO", "PROGRAMADOR",
+      "DENTISTA", "FOTÓGRAFO", "MODELO", "GRANJERO"
+    ],
+    Deportes: [
+      "Fútbol", "Básquetbol", "Tenis", "Natación", "Voleibol", "Boxeo", "Golf", "Rugby", "Béisbol", "Atletismo",
+      "Ciclismo", "Fórmula 1", "Esquí", "Surf", "Karate", "Judo", "Ping Pong", "Bádminton", "Escalada", "Patinaje",
+      "Hockey", "Waterpolo", "Gimnasia", "Tiro con Arco", "Remo", "Balonmano", "Esgrima", "Equitación", "Snowboard", "Motociclismo"
+    ],
+    Profesiones: [
+      "Médico", "Bombero", "Policía", "Profesor", "Cocinero", "Astronauta", "Mecánico", "Abogado", "Periodista", "Actor",
+      "Cantante", "Ingeniero", "Arquitecto", "Carpintero", "Electricista", "Plomero", "Peluquero", "Jardinero", "Veterinario", "Piloto",
+      "Sobrecargo", "Mesero", "Pintor", "Juez", "Científico", "Programador", "Dentista", "Fotógrafo", "Modelo", "Granjero"
+    ],
+    Comida: [
+      "Pizza", "Hamburguesa", "Sushi", "Paella", "Tacos", "Espagueti", "Ensalada", "Helado", "Chocolate", "Omelet",
+      "Pollo Rostizado", "Sopa", "Queso", "Pan", "Huevo Estrellado", "Croquetas", "Lasaña", "Burrito", "Hot Dog",
+      "Bistec", "Pescado", "Mariscos", "Arroz", "Fruta", "Yogur", "Pastel", "Churros", "Jamón", "Empanada"
+    ],
+    Animales: [
+      "León", "Tigre", "Elefante", "Jirafa", "Perro", "Gato", "Ratón", "Serpiente", "Águila", "Tiburón",
+      "Ballena", "Pingüino", "Canguro", "Mono", "Vaca", "Cerdo", "Caballo", "Gallina", "Rana", "Tortuga",
+      "Araña", "Abeja", "Mariposa", "Lobo", "Oso", "Conejo", "Pato", "Búho", "Cocodrilo", "Cebra"
+    ],
+    Transporte: [
+      "Carro", "Autobús", "Tren", "Avión", "Bicicleta", "Moto", "Barco", "Submarino", "Helicóptero", "Cohete",
+      "Patineta", "Taxi", "Camión", "Ambulancia", "Camión de Bomberos", "Patrulla", "Tractor", "Scooter", "Globo Aerostático", "Paracaídas",
+      "Metro", "Tranvía", "Crucero", "Moto Acuática", "Elevador", "Teleférico"
+    ]
+  },
+  hi:{
+    Palabras: [
+      "बिल्ली", "टाइगर", "शेर", "हाथी", "जिराफ", "पेंगुइन", "डॉल्फिन", "शार्क", "गरुड़", "साँप",
+      "पिज़्ज़ा", "हैम्बर्गर", "सुशी", "पास्ता", "आइसक्रीम", "चॉकलेट", "कॉफ़ी", "बीयर", "वाइन", "पानी",
+      "अस्पताल", "स्कूल", "हवाई अड्डा", "सिनेमा हॉल", "पुस्तकालय", "जिम्नेजियम", "सुपरमार्केट", "रेस्तरां", "संग्रहालय", "होटल",
+      "कार", "साइकिल", "हवाई जहाज", "ट्रेन", "जहाज", "बस", "मोटरसाइकिल", "हेलीकॉप्टर", "रॉकेट", "सबमरीन",
+      "गिटार", "पियानो", "ड्रम्स", "वायलिन", "ट्रंपेट", "माइक्रोफोन", "स्पीकर", "हेडफोन", "कैमरा", "टेलीविजन",
+      "जूता", "टी-शर्ट", "पैंट", "ड्रेस", "टोपी", "चश्मा", "घड़ी", "अंगूठी", "हार", "बैग",
+      "डॉक्टर", "फायरमैन", "पुलिस", "प्रोफेसर", "कुक", "एस्ट्रोनॉट", "मेकैनिक", "वकील", "पत्रकार", "अभिनेता",
+      "गायक", "इंजीनियर", "आर्किटेक्ट", "कारपेंटर", "इलेक्ट्रिशियन", "प्लंबर", "हेयरड्रेसर", "गार्डनर", "वेटरनरी", "पायलट",
+      "फ्लाइट अटेंडेंट", "वेटर", "पेंटर", "जज", "साइंटिस्ट", "प्रोग्रामर", "डेंटिस्ट", "फोटोग्राफर", "मॉडल", "किसान"
+    ],
+    Deportes: [
+      "फुटबॉल", "बास्केटबॉल", "टेनिस", "तैराकी", "वॉलीबॉल", "बॉक्सिंग", "गोल्फ़", "रग्बी", "बेसबॉल", "एथलेटिक्स",
+      "साइकिलिंग", "फॉर्मूला 1", "स्कीइंग", "सर्फिंग", "कराटे", "जूडो", "पिंग पोंग", "बैडमिंटन", "चढ़ाई", "स्केटबोर्डिंग",
+      "हॉकी", "वाटर पोलो", "जिम्नास्टिक्स", "आर्चरी", "रोइंग", "हैंडबॉल", "फेंसिंग", "घुड़सवारी", "स्नोबोर्डिंग", "मोटरसाइकिल रेसिंग"
+    ],
+    Profesiones: [
+      "डॉक्टर", "फायरमैन", "पुलिस", "प्रोफेसर", "कुक", "एस्ट्रोनॉट", "मेकैनिक", "वकील", "पत्रकार", "अभिनेता",
+      "गायक", "इंजीनियर", "आर्किटेक्ट", "कारपेंटर", "इलेक्ट्रिशियन", "प्लंबर", "हेयरड्रेसर", "गार्डनर", "वेटरनरी", "पायलट",
+      "फ्लाइट अटेंडेंट", "वेटर", "पेंटर", "जज", "साइंटिस्ट", "प्रोग्रामर", "डेंटिस्ट", "फोटोग्राफर", "मॉडल", "किसान"
+    ],
+    Comida: [
+      "पिज़्ज़ा", "हैम्बर्गर", "सुशी", "पास्ता", "आइसक्रीम", "चॉकलेट", "कॉफ़ी", "बीयर", "वाइन", "पानी",
+      "डोरिया", "सूप", "पनीर", "ब्रेड", "ऑमलेट", "कोरोक्के", "लज़ान्या", "बुरिटो", "हॉट डॉग",
+      "स्टेक", "मछली", "समुद्री भोजन", "चावल", "फल", "दही", "केक", "चुरोस", "हैम", "एम्पनाडा"
+      ],
+    Animales: [
+      "शेर", "टाइगर", "हाथी", "जिराफ", "कुत्ता", "बिल्ली", "चूहा", "साँप", "गरुड़", "तिमिंगल",
+      "व्हेल", "पेंगुइन", "कंगारू", "बंदर", "गाय", "सूअर", "घोड़ा", "मुर्गी", "मेंढक", "कछुआ",
+      "मकड़ी", "मधुमक्खी", "तितली", "भेड़िया", "भालू", "खरगोश", "बतख", "उल्लू", "मगरमच्छ", "ज़ेबरा"
+    ],
+    Transporte: [
+      "कार", "बस", "ट्रेन", "हवाई जहाज", "साइकिल", "मोटरसाइकिल", "जहाज", "सबमरीन", "हेलीकॉप्टर", "रॉकेट",
+      "स्केटबोर्ड", "टैक्सी", "ट्रक", "एम्बुलेंस", "फायर ट्रक", "पुलिस कार", "ट्रैक्टर", "इलेक्ट्रिक स्कूटर", "हॉट एयर बलून", "पैराशूट",
+      "मेट्रो", "ट्रामवे", "क्रूज़ शिप", "जेट स्की", "लिफ्ट", "केबल कार"
+      ]
   }
+
 };
 
 export default gameData;
