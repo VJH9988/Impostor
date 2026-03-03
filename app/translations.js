@@ -53,6 +53,7 @@ const translations = {
     oracleDesc: 'El Oráculo conoce la identidad de los impostores desde el principio. Su objetivo es ayudar a los demás a descubrir quiénes son los impostores sin revelar su propia identidad. Si los impostores adivinan la identidad del Oráculo al ser eliminados, ganan automáticamente.',  
     hunterDesc: 'El Cazador sabe la palabra secreta desde el principio. Si es eliminado, tiene la opción de eliminar a alguien con él.',
     understood: '¡Entendido!',
+    gamePlayerStarts: 'El jugador que empieza es:',
     gameUnknownImpostors: '(Nº de impostores desconocido...)',
     gameRevealImpostorWord: 'Revelar impostor y palabra',
     gameWordWas: 'La palabra era:',
