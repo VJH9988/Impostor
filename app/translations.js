@@ -388,6 +388,7 @@ const translations = {
     impostorCountError: 'Il ne peut pas y avoir %{count} imposteurs avec %{players} joueurs.',
     minPlayersForRoles: 'Il faut au moins 4 joueurs pour activer les rôles spéciaux.',
     duplicatePlayer: 'Ce joueur est déjà dans la liste',
+    specialRoles: 'Rôles spéciaux',
     oraculo: 'Oracle',
     cazador: 'Chasseur',
     oracleDesc: 'L\'Oracle connaît l\'identité des imposteurs dès le début. Son objectif est d\'aider les autres à découvrir qui sont les imposteurs sans révéler sa propre identité. Si les imposteurs devinent l\'identité de l\'Oracle en l\'éliminant, ils gagnent automatiquement.',
