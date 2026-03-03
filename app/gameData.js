@@ -16,53 +16,71 @@ const gameData = {
       "HOCKEY", "WATERPOLO", "GIMNASIA", "TIRO CON ARCO", "REMO", "BALONMANO", "ESGRIMA", "HÍPICA", "SNOWBOARD", "MOTOCICLISMO",
       "MECÁNICO", "ABOGADO", "PERIODISTA", "ACTOR", "CANTANTE", "INGENIERO", "ARQUITECTO", "CARPINTERO", "ELECTRICISTA", "FONTANERO",
       "PELUQUERO", "JARDINERO", "VETERINARIO", "PILOTO", "AZAFATO/A", "CAMARERO", "PINTOR", "JUEZ", "CIENTÍFICO", "PROGRAMADOR",
-      "DENTISTA", "FOTÓGRAFO", "MODELO", "GRANJERO"
+      "DENTISTA", "FOTÓGRAFO", "MODELO", "GRANJERO", "PERA","SANDÍA","MELÓN","KIWI","PIÑA","HAMBURGUESERÍA","CAFETERÍA","FARMACIA","PANADERÍA","JOYERÍA",
+      "ORDENADOR","TABLETA","TECLADO","RATÓN","IMPRESORA","SATÉLITE","PLANETA","GALAXIA","COMETA","METEORITO",
+      "BUFANDA","CHAQUETA","GUANTES","CALCETINES","PIJAMA","PRINCESA","CABALLERO","SAMURÁI","VIKINGO","HECHICERO",
+      "CASTILLO","PUENTE","TORRE","ESTADIO","FARO","CANGREJO","MEDUSA","PULPO","ERIZO","FOCA",
+      "TRINEO","CARRETA","VELERO","CANOA","DIRIGIBLE", "GALLETAS", "MAGDALENA", "DONUT", "BATIDO", "ZUMO", "LECHE", "YOGURT", "QUESO",
+       "PAN", "ARROZ", "PASTEL", "CHURROS", "Fútbol Sala", "Pádel", "Psicólogo", "Contable", "Trineo", "Carreta", "Velero", "Canoa", "Dirigible"
     ],
     Deportes: [
       "Fútbol", "Baloncesto", "Tenis", "Natación", "Voleibol", "Boxeo", "Golf", "Rugby", "Béisbol", "Atletismo",
       "Ciclismo", "Fórmula 1", "Esquí", "Surf", "Kárate", "Judo", "Ping Pong", "Bádminton", "Escalada", "Patinaje",
-      "Hockey", "Waterpolo", "Gimnasia", "Tiro con Arco", "Remo", "Balonmano", "Esgrima", "Hípica", "Snowboard", "Motociclismo"
+      "Hockey", "Waterpolo", "Gimnasia", "Tiro con Arco", "Remo", "Balonmano", "Esgrima", "Hípica", "Snowboard", "Motociclismo",
+      "Fútbol Sala", "Pádel"
     ],
     Profesiones: [
       "Médico", "Bombero", "Policía", "Profesor", "Cocinero", "Astronauta", "Mecánico", "Abogado", "Periodista", "Actor",
       "Cantante", "Ingeniero", "Arquitecto", "Carpintero", "Electricista", "Fontanero", "Peluquero", "Jardinero", "Veterinario", "Piloto",
-      "Azafato/a", "Camarero", "Pintor", "Juez", "Científico", "Programador", "Dentista", "Fotógrafo", "Modelo", "Granjero"
+      "Azafato/a", "Camarero", "Pintor", "Juez", "Científico", "Programador", "Dentista", "Fotógrafo", "Modelo", "Granjero", "Programador",
+      "Psicólogo", "Contable"
     ],
     Comida: [
       "Pizza", "Hamburguesa", "Sushi", "Paella", "Tacos", "Espaguetis", "Ensalada", "Helado", "Chocolate", "Tortilla",
       "Pollo Asado", "Sopa", "Queso", "Pan", "Huevo Frito", "Croquetas", "Lasaña", "Burrito", "Hot Dog",
-      "Filete", "Pescado", "Marisco", "Arroz", "Fruta", "Yogur", "Pastel", "Churros", "Jamón", "Empanada"
+      "Filete", "Pescado", "Marisco", "Arroz", "Fruta", "Yogur", "Pastel", "Churros", "Jamón", "Empanada",
+      "Galletas", "Magdalena", "Donut", "Batido", "Zumo", "Leche"
     ],
     Animales: [
       "León", "Tigre", "Elefante", "Jirafa", "Perro", "Gato", "Ratón", "Serpiente", "Águila", "Tiburón",
       "Ballena", "Pingüino", "Canguro", "Mono", "Vaca", "Cerdo", "Caballo", "Gallina", "Rana", "Tortuga",
-      "Araña", "Abeja", "Mariposa", "Lobo", "Oso", "Conejo", "Pato", "Búho", "Cocodrilo", "Cebra"
+      "Araña", "Abeja", "Mariposa", "Lobo", "Oso", "Conejo", "Pato", "Búho", "Cocodrilo", "Cebra",
+      "Cangrejo", "Medusa", "Pulpo", "Erizo", "Foca"
     ],
     Transporte: [
       "Coche", "Autobús", "Tren", "Avión", "Bicicleta", "Moto", "Barco", "Submarino", "Helicóptero", "Cohete",
       "Monopatín", "Taxi", "Camión", "Ambulancia", "Camión de Bomberos", "Coche de Policía", "Tractor", "Patinete", "Globo Aerostático", "Paracaídas",
-      "Metro", "Tranvía", "Crucero", "Moto de Agua", "Ascensor", "Teleférico"
+      "Metro", "Tranvía", "Crucero", "Moto de Agua", "Ascensor", "Teleférico", "Velero", "Canoa", "Dirigible"
     ]
   },
   en: {
     Palabras: [
-      "CAT", "TIGER", "LION", "ELEPHANT", "GIRAFFE", "PENGUIN", "DOLPHIN", "SHARK", "EAGLE", "SNAKE",
-      "PIZZA", "BURGER", "SUSHI", "PASTA", "ICE CREAM", "CHOCOLATE", "COFFEE", "BEER", "WINE", "WATER",
-      "HOSPITAL", "SCHOOL", "AIRPORT", "CINEMA", "LIBRARY", "GYM", "SUPERMARKET", "RESTAURANT", "MUSEUM", "HOTEL",
-      "CAR", "BICYCLE", "AIRPLANE", "TRAIN", "BOAT", "BUS", "MOTORCYCLE", "HELICOPTER", "ROCKET", "SUBMARINE",
-      "GUITAR", "PIANO", "DRUMS", "VIOLIN", "TRUMPET", "MICROPHONE", "SPEAKER", "HEADPHONES", "CAMERA", "TELEVISION",
-      "SHOE", "T-SHIRT", "TROUSERS", "DRESS", "HAT", "GLASSES", "WATCH", "RING", "NECKLACE", "BACKPACK",
-      "DOCTOR", "POLICE OFFICER", "FIREFIGHTER", "TEACHER", "CHEF", "ASTRONAUT", "PIRATE", "CLOWN", "MAGICIAN", "KING",
-      "SUN", "SNOW", "RAIN", "WIND", "FIRE", "FOREST", "DESERT", "ISLAND", "VOLCANO", "CAVE",
-      "GHOST", "ZOMBIE", "VAMPIRE", "ROBOT", "ALIEN", "DRAGON", "UNICORN", "SUPERHERO", "NINJA", "MUMMY",
-      "CHAIR", "BED", "SOFA", "DOOR", "WINDOW", "MIRROR", "KEY", "COIN", "BILL", "MAP",
-      "MOTHER-IN-LAW", "POLITICIAN", "SOCCER", "BASKETBALL", "TENNIS", "SWIMMING", "VOLLEYBALL", "BOXING", "GOLF", "RUGBY", "BASEBALL",
-      "ATHLETICS", "CYCLING", "FORMULA 1", "SKIING", "SURFING", "KARATE", "JUDO", "PING PONG", "BADMINTON", "CLIMBING", "SKATING",
-      "HOCKEY", "WATER POLO", "GYMNASTICS", "ARCHERY", "ROWING", "HANDBALL", "FENCING", "HORSE RIDING", "SNOWBOARD", "MOTORCYCLING",
-      "MECHANIC", "LAWYER", "JOURNALIST", "ACTOR", "SINGER", "ENGINEER", "ARCHITECT", "CARPENTER", "ELECTRICIAN", "PLUMBER",
-      "HAIRDRESSER", "GARDENER", "VETERINARIAN", "PILOT", "FLIGHT ATTENDANT", "WAITER", "PAINTER", "JUDGE", "SCIENTIST", "PROGRAMMER",
-      "DENTIST", "PHOTOGRAPHER", "MODEL", "FARMER"
-    ],
+  "CAT", "TIGER", "LION", "ELEPHANT", "GIRAFFE", "PENGUIN", "DOLPHIN", "SHARK", "EAGLE", "SNAKE",
+  "PIZZA", "HAMBURGER", "SUSHI", "PASTA", "ICE CREAM", "CHOCOLATE", "COFFEE", "BEER", "WINE", "WATER",
+  "HOSPITAL", "SCHOOL", "AIRPORT", "CINEMA", "LIBRARY", "GYM", "SUPERMARKET", "RESTAURANT", "MUSEUM", "HOTEL",
+  "CAR", "BICYCLE", "AIRPLANE", "TRAIN", "BOAT", "BUS", "MOTORCYCLE", "HELICOPTER", "ROCKET", "SUBMARINE",
+  "GUITAR", "PIANO", "DRUMS", "VIOLIN", "TRUMPET", "MICROPHONE", "SPEAKER", "HEADPHONES", "CAMERA", "TELEVISION",
+  "SHOE", "T-SHIRT", "PANTS", "DRESS", "HAT", "GLASSES", "WATCH", "RING", "NECKLACE", "BACKPACK",
+  "DOCTOR", "POLICE OFFICER", "FIREFIGHTER", "TEACHER", "COOK", "ASTRONAUT", "PIRATE", "CLOWN", "MAGICIAN", "KING",
+  "SUN", "SNOW", "RAIN", "WIND", "FIRE", "FOREST", "DESERT", "ISLAND", "VOLCANO", "CAVE",
+  "GHOST", "ZOMBIE", "VAMPIRE", "ROBOT", "ALIEN", "DRAGON", "UNICORN", "SUPERHERO", "NINJA", "MUMMY",
+  "CHAIR", "BED", "SOFA", "DOOR", "WINDOW", "MIRROR", "KEY", "COIN", "BANKNOTE", "MAP",
+  "MOTHER-IN-LAW", "POLITICIAN", "FOOTBALL", "BASKETBALL", "TENNIS", "SWIMMING", "VOLLEYBALL", "BOXING", "GOLF", "RUGBY", "BASEBALL",
+  "ATHLETICS", "CYCLING", "FORMULA 1", "SKIING", "SURFING", "KARATE", "JUDO", "TABLE TENNIS", "BADMINTON", "CLIMBING", "SKATING",
+  "HOCKEY", "WATER POLO", "GYMNASTICS", "ARCHERY", "ROWING", "HANDBALL", "FENCING", "HORSE RIDING", "SNOWBOARDING", "MOTORCYCLING",
+  "MECHANIC", "LAWYER", "JOURNALIST", "ACTOR", "SINGER", "ENGINEER", "ARCHITECT", "CARPENTER", "ELECTRICIAN", "PLUMBER",
+  "HAIRDRESSER", "GARDENER", "VET", "PILOT", "FLIGHT ATTENDANT", "WAITER", "PAINTER", "JUDGE", "SCIENTIST", "PROGRAMMER",
+  "DENTIST", "PHOTOGRAPHER", "MODEL", "FARMER", "PEAR", "WATERMELON", "MELON", "KIWI", "PINEAPPLE",
+  "BURGER RESTAURANT", "CAFÉ", "PHARMACY", "BAKERY", "JEWELRY STORE",
+  "COMPUTER", "TABLET", "KEYBOARD", "MOUSE", "PRINTER", "SATELLITE", "PLANET", "GALAXY", "COMET", "METEORITE",
+  "SCARF", "JACKET", "GLOVES", "SOCKS", "PYJAMAS", "PRINCESS", "KNIGHT", "SAMURAI", "VIKING", "SORCERER",
+  "CASTLE", "BRIDGE", "TOWER", "STADIUM", "LIGHTHOUSE",
+  "CRAB", "JELLYFISH", "OCTOPUS", "SEA URCHIN", "SEAL",
+  "SLED", "CART", "SAILBOAT", "CANOE", "AIRSHIP",
+  "COOKIES", "MUFFIN", "DONUT", "MILKSHAKE", "JUICE", "MILK", "YOGURT", "CHEESE",
+  "BREAD", "RICE", "CAKE", "CHURROS",
+  "FUTSAL", "PADEL", "PSYCHOLOGIST", "ACCOUNTANT"
+],
     Deportes: ["Soccer", "Basketball", "Tennis", "Swimming", "Volleyball", "Boxing", "Golf", "Rugby", "Baseball", "Athletics", "Cycling", "Formula 1", "Skiing", "Surfing", "Karate", "Judo", "Ping Pong", "Badminton", "Climbing", "Skating", "Hockey", "Water Polo", "Gymnastics", "Archery", "Rowing", "Handball", "Fencing", "Horse Riding", "Snowboard", "Motorcycling"],
     Profesiones: ["Doctor", "Firefighter", "Police Officer", "Teacher", "Chef", "Astronaut", "Mechanic", "Lawyer", "Journalist", "Actor", "Singer", "Engineer", "Architect", "Carpenter", "Electrician", "Plumber", "Hairdresser", "Gardener", "Veterinarian", "Pilot", "Flight Attendant", "Waiter", "Painter", "Judge", "Scientist", "Programmer", "Dentist", "Photographer", "Model", "Farmer"],
     Comida: ["Pizza", "Burger", "Sushi", "Paella", "Tacos", "Spaghetti", "Salad", "Ice Cream", "Chocolate", "Omelette", "Roast Chicken", "Soup", "Cheese", "Bread", "Fried Egg", "Croquettes", "Lasagna", "Burrito", "Hot Dog", "Steak", "Fish", "Seafood", "Rice", "Fruit", "Yogurt", "Cake", "Churros", "Ham", "Pie"],
