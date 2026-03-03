@@ -153,7 +153,7 @@ export default function HomeScreen() {
               <Text style={styles.startButtonText}>{i18n.t('newGame')}</Text>
             </TouchableOpacity>
 
-            <Text style={styles.versionText}>v1.0</Text>
+            <Text style={styles.versionText}>v1.1</Text>
           </View>
 
           <Modal animationType="fade" transparent={true} visible={modalVisible} onRequestClose={() => setModalVisible(false)}>
