@@ -1019,6 +1019,26 @@ const i18n = new I18n(translations);
 const defaultLocale = 'en';
 const supportedLocales = Object.keys(translations);
 
+const normalizeLocale = (locale) => {
+  if (!locale || typeof locale !== 'string') {
+    return defaultLocale;
+  }
+
+  const normalized = locale.replace('_', '-').toLowerCase();
+  const [languageCode, regionCode] = normalized.split('-');
+  const regionalLocale = regionCode ? `${languageCode}_${regionCode}` : languageCode;
+
+  if (supportedLocales.includes(regionalLocale)) {
+    return regionalLocale;
+  }
+
+  if (supportedLocales.includes(languageCode)) {
+    return languageCode;
+  }
+
+  return defaultLocale;
+};
+
 const detectDeviceLocale = () => {
   const localeFromIntl = global?.Intl?.DateTimeFormat?.().resolvedOptions?.().locale;
   const localeFromNavigator = global?.navigator?.language;
@@ -1028,13 +1048,7 @@ const detectDeviceLocale = () => {
 
   const resolvedLocale = localeFromIntl || localeFromNavigator || (Platform.OS === 'android' ? localeFromAndroid : localeFromIos);
 
-  if (!resolvedLocale || typeof resolvedLocale !== 'string') {
-    return defaultLocale;
-  }
-
-  const [languageCode] = resolvedLocale.replace('_', '-').toLowerCase().split('-');
-
-  return supportedLocales.includes(languageCode) ? languageCode : defaultLocale;
+  return normalizeLocale(resolvedLocale);
 };
 
 i18n.locale = detectDeviceLocale();
