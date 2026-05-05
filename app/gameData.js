@@ -1,58 +1,93 @@
 const gameData = {
-  es: {
-    Palabras: [
-      "GATO", "TIGRE", "LEÓN", "ELEFANTE", "JIRAFA", "PINGÜINO", "DELFÍN", "TIBURÓN", "ÁGUILA", "SERPIENTE",
-      "PIZZA", "HAMBURGUESA", "SUSHI", "PASTA", "HELADO", "CHOCOLATE", "CAFÉ", "CERVEZA", "VINO", "AGUA",
-      "HOSPITAL", "ESCUELA", "AEROPUERTO", "CINE", "BIBLIOTECA", "GIMNASIO", "SUPERMERCADO", "RESTAURANTE", "MUSEO", "HOTEL",
-      "COCHE", "BICICLETA", "AVIÓN", "TREN", "BARCO", "AUTOBÚS", "MOTO", "HELICÓPTERO", "COHETE", "SUBMARINO",
-      "GUITARRA", "PIANO", "BATERÍA", "VIOLÍN", "TROMPETA", "MICRÓFONO", "ALTAVOZ", "AURICULARES", "CÁMARA", "TELEVISIÓN",
-      "ZAPATO", "CAMISETA", "PANTALÓN", "VESTIDO", "SOMBRERO", "GAFAS", "RELOJ", "ANILLO", "COLLAR", "MOCHILA",
-      "MÉDICO", "POLICÍA", "BOMBERO", "PROFESOR", "COCINERO", "ASTRONAUTA", "PIRATA", "PAYASO", "MAGO", "REY",
-      "SOL", "NIEVE", "LLUVIA", "VIENTO", "FUEGO", "BOSQUE", "DESIERTO", "ISLA", "VOLCÁN", "CUEVA",
-      "FANTASMA", "ZOMBIE", "VAMPIRO", "ROBOT", "ALIENÍGENA", "DRAGÓN", "UNICORNIO", "SUPERHÉROE", "NINJA", "MOMIA",
-      "SILLA", "CAMA", "SOFÁ", "PUERTA", "VENTANA", "ESPEJO", "LLAVE", "MONEDA", "BILLETE", "MAPA",
-      "SUEGRA", "POLÍTICO", "FÚTBOL", "BALONCESTO", "TENIS", "NATACIÓN", "VOLEIBOL", "BOXEO", "GOLF", "RUGBY", "BÉISBOL",
-      "ATLETISMO", "CICLISMO", "FÓRMULA 1", "ESQUÍ", "SURF", "KÁRATE", "JUDO", "PING PONG", "BÁDMINTON", "ESCALADA", "PATINAJE",
-      "HOCKEY", "WATERPOLO", "GIMNASIA", "TIRO CON ARCO", "REMO", "BALONMANO", "ESGRIMA", "HÍPICA", "SNOWBOARD", "MOTOCICLISMO",
-      "MECÁNICO", "ABOGADO", "PERIODISTA", "ACTOR", "CANTANTE", "INGENIERO", "ARQUITECTO", "CARPINTERO", "ELECTRICISTA", "FONTANERO",
-      "PELUQUERO", "JARDINERO", "VETERINARIO", "PILOTO", "AZAFATO/A", "CAMARERO", "PINTOR", "JUEZ", "CIENTÍFICO", "PROGRAMADOR",
-      "DENTISTA", "FOTÓGRAFO", "MODELO", "GRANJERO", "PERA","SANDÍA","MELÓN","KIWI","PIÑA","HAMBURGUESERÍA","CAFETERÍA","FARMACIA","PANADERÍA","JOYERÍA",
-      "ORDENADOR","TABLETA","TECLADO","RATÓN","IMPRESORA","SATÉLITE","PLANETA","GALAXIA","COMETA","METEORITO",
-      "BUFANDA","CHAQUETA","GUANTES","CALCETINES","PIJAMA","PRINCESA","CABALLERO","SAMURÁI","VIKINGO","HECHICERO",
-      "CASTILLO","PUENTE","TORRE","ESTADIO","FARO","CANGREJO","MEDUSA","PULPO","ERIZO","FOCA",
-      "TRINEO","CARRETA","VELERO","CANOA","DIRIGIBLE", "GALLETAS", "MAGDALENA", "DONUT", "BATIDO", "ZUMO", "LECHE", "YOGURT", "QUESO",
-       "PAN", "ARROZ", "PASTEL", "CHURROS", "Fútbol Sala", "Pádel", "Psicólogo", "Contable", "Trineo", "Carreta", "Velero", "Canoa", "Dirigible"
-    ],
-    Deportes: [
-      "Fútbol", "Baloncesto", "Tenis", "Natación", "Voleibol", "Boxeo", "Golf", "Rugby", "Béisbol", "Atletismo",
-      "Ciclismo", "Fórmula 1", "Esquí", "Surf", "Kárate", "Judo", "Ping Pong", "Bádminton", "Escalada", "Patinaje",
-      "Hockey", "Waterpolo", "Gimnasia", "Tiro con Arco", "Remo", "Balonmano", "Esgrima", "Hípica", "Snowboard", "Motociclismo",
-      "Fútbol Sala", "Pádel"
-    ],
-    Profesiones: [
-      "Médico", "Bombero", "Policía", "Profesor", "Cocinero", "Astronauta", "Mecánico", "Abogado", "Periodista", "Actor",
-      "Cantante", "Ingeniero", "Arquitecto", "Carpintero", "Electricista", "Fontanero", "Peluquero", "Jardinero", "Veterinario", "Piloto",
-      "Azafato/a", "Camarero", "Pintor", "Juez", "Científico", "Programador", "Dentista", "Fotógrafo", "Modelo", "Granjero", "Programador",
-      "Psicólogo", "Contable"
-    ],
-    Comida: [
-      "Pizza", "Hamburguesa", "Sushi", "Paella", "Tacos", "Espaguetis", "Ensalada", "Helado", "Chocolate", "Tortilla",
-      "Pollo Asado", "Sopa", "Queso", "Pan", "Huevo Frito", "Croquetas", "Lasaña", "Burrito", "Hot Dog",
-      "Filete", "Pescado", "Marisco", "Arroz", "Fruta", "Yogur", "Pastel", "Churros", "Jamón", "Empanada",
-      "Galletas", "Magdalena", "Donut", "Batido", "Zumo", "Leche"
-    ],
-    Animales: [
-      "León", "Tigre", "Elefante", "Jirafa", "Perro", "Gato", "Ratón", "Serpiente", "Águila", "Tiburón",
-      "Ballena", "Pingüino", "Canguro", "Mono", "Vaca", "Cerdo", "Caballo", "Gallina", "Rana", "Tortuga",
-      "Araña", "Abeja", "Mariposa", "Lobo", "Oso", "Conejo", "Pato", "Búho", "Cocodrilo", "Cebra",
-      "Cangrejo", "Medusa", "Pulpo", "Erizo", "Foca"
-    ],
-    Transporte: [
-      "Coche", "Autobús", "Tren", "Avión", "Bicicleta", "Moto", "Barco", "Submarino", "Helicóptero", "Cohete",
-      "Monopatín", "Taxi", "Camión", "Ambulancia", "Camión de Bomberos", "Coche de Policía", "Tractor", "Patinete", "Globo Aerostático", "Paracaídas",
-      "Metro", "Tranvía", "Crucero", "Moto de Agua", "Ascensor", "Teleférico", "Velero", "Canoa", "Dirigible"
-    ]
-  },
+  es:{
+  Palabras: [
+    "GATO","TIGRE","LEÓN","ELEFANTE","JIRAFA","PINGÜINO","DELFÍN","TIBURÓN","ÁGUILA","SERPIENTE",
+    "PIZZA","HAMBURGUESA","SUSHI","PASTA","HELADO","CHOCOLATE","CAFÉ","CERVEZA","VINO","AGUA",
+    "HOSPITAL","ESCUELA","AEROPUERTO","CINE","BIBLIOTECA","GIMNASIO","SUPERMERCADO","RESTAURANTE","MUSEO","HOTEL",
+    "COCHE","BICICLETA","AVIÓN","TREN","BARCO","AUTOBÚS","MOTO","HELICÓPTERO","COHETE","SUBMARINO",
+    "GUITARRA","PIANO","BATERÍA","VIOLÍN","TROMPETA","MICRÓFONO","ALTAVOZ","AURICULARES","CÁMARA","TELEVISIÓN",
+    "ZAPATO","CAMISETA","PANTALÓN","VESTIDO","SOMBRERO","GAFAS","RELOJ","ANILLO","COLLAR","MOCHILA",
+    "MÉDICO","POLICÍA","BOMBERO","PROFESOR","COCINERO","ASTRONAUTA","PIRATA","PAYASO","MAGO","REY",
+    "SOL","NIEVE","LLUVIA","VIENTO","FUEGO","BOSQUE","DESIERTO","ISLA","VOLCÁN","CUEVA",
+    "FANTASMA","ZOMBIE","VAMPIRO","ROBOT","ALIENÍGENA","DRAGÓN","UNICORNIO","SUPERHÉROE","NINJA","MOMIA",
+    "SILLA","CAMA","SOFÁ","PUERTA","VENTANA","ESPEJO","LLAVE","MONEDA","BILLETE","MAPA",
+    "FÚTBOL","BALONCESTO","TENIS","NATACIÓN","VOLEIBOL","BOXEO","GOLF","RUGBY","BÉISBOL",
+    "ATLETISMO","CICLISMO","FÓRMULA 1","ESQUÍ","SURF","KÁRATE","JUDO","PING PONG","BÁDMINTON","ESCALADA",
+    "HOCKEY","WATERPOLO","GIMNASIA","TIRO CON ARCO","REMO","BALONMANO","ESGRIMA","HÍPICA","SNOWBOARD","MOTOCICLISMO",
+    "MECÁNICO","ABOGADO","PERIODISTA","ACTOR","CANTANTE","INGENIERO","ARQUITECTO","CARPINTERO","ELECTRICISTA","FONTANERO",
+    "PELUQUERO","JARDINERO","VETERINARIO","PILOTO","AZAFATO/A","CAMARERO","PINTOR","JUEZ","CIENTÍFICO","PROGRAMADOR",
+    "DENTISTA","FOTÓGRAFO","MODELO","GRANJERO",
+    "PERA","SANDÍA","MELÓN","KIWI","PIÑA",
+    "HAMBURGUESERÍA","CAFETERÍA","FARMACIA","PANADERÍA","JOYERÍA",
+    "ORDENADOR","TABLETA","TECLADO","RATÓN","IMPRESORA","SATÉLITE","PLANETA","GALAXIA","COMETA","METEORITO",
+    "BUFANDA","CHAQUETA","GUANTES","CALCETINES","PIJAMA",
+    "PRINCESA","CABALLERO","SAMURÁI","VIKINGO","HECHICERO",
+    "CASTILLO","PUENTE","TORRE","ESTADIO","FARO",
+    "CANGREJO","MEDUSA","PULPO","ERIZO","FOCA",
+    "TRINEO","CARRETA","VELERO","CANOA","DIRIGIBLE",
+    "GALLETAS","MAGDALENA","DONUT","BATIDO","ZUMO","LECHE","YOGUR","QUESO","PAN","ARROZ","PASTEL","CHURROS",
+    "FÚTBOL SALA","PÁDEL","PSICÓLOGO","CONTABLE",
+
+    // 🔥 NUEVAS (interesantes para impostor)
+    "CÁRCEL","BANCO","OFICINA","PLAYA","SELVA","MONTAÑA","BASE MILITAR","NAVE ESPACIAL","CIRCO","PARQUE DE ATRACCIONES",
+    "BRÚJULA","LINTERNA","WALKIE-TALKIE","DADO","CAJA FUERTE","MÁSCARA","DISFRAZ","RELOJ DE ARENA","IMÁN","CANDADO",
+    "VILLANO","HÉROE","MUTANTE","CLON","ÁNGEL","DEMONIO",
+    "CAMALÉON","PANTERA","HIENA","MAPACHE","HURÓN","CASTOR","ALCE","BISONTE","ORCA","MORSA",
+    "CROISSANT","NACHOS","KEBAB","FALAFEL","RAMEN","CURRY","GAZPACHO","CREPE","FLAN",
+    "SEGWAY","LIMUSINA","BUGGY","GÓNDOLA","ZEPPELÍN","KAYAK","TREN BALA","FURGONETA","CARAVANA",
+    "DETECTIVE","ESPÍA","YOUTUBER","INFLUENCER","TRADUCTOR","GUÍA TURÍSTICO","REPARTIDOR","DISEÑADOR","ENTRENADOR",
+    "PARKOUR","SKATE","BMX","CROSSFIT","HALTEROFILIA","TRIATLÓN","PENTATLÓN","LUCHA LIBRE","ESQUÍ ACUÁTICO","SLACKLINE"
+  ],
+
+  Deportes: [
+    "Fútbol","Baloncesto","Tenis","Natación","Voleibol","Boxeo","Golf","Rugby","Béisbol","Atletismo",
+    "Ciclismo","Fórmula 1","Esquí","Surf","Kárate","Judo","Ping Pong","Bádminton","Escalada","Patinaje",
+    "Hockey","Waterpolo","Gimnasia","Tiro con Arco","Remo","Balonmano","Esgrima","Hípica","Snowboard","Motociclismo",
+    "Fútbol Sala","Pádel",
+
+    // nuevos
+    "Parkour","Skate","BMX","Crossfit","Halterofilia","Triatlón","Pentatlón","Lucha libre","Esquí acuático","Slackline"
+  ],
+
+  Profesiones: [
+    "Médico","Bombero","Policía","Profesor","Cocinero","Astronauta","Mecánico","Abogado","Periodista","Actor",
+    "Cantante","Ingeniero","Arquitecto","Carpintero","Electricista","Fontanero","Peluquero","Jardinero","Veterinario","Piloto",
+    "Azafato/a","Camarero","Pintor","Juez","Científico","Programador","Dentista","Fotógrafo","Modelo","Granjero",
+    "Psicólogo","Contable",
+
+    // nuevas
+    "Detective","Espía","Youtuber","Influencer","Traductor","Guía turístico","Repartidor","Diseñador","Entrenador"
+  ],
+
+  Comida: [
+    "Pizza","Hamburguesa","Sushi","Paella","Tacos","Espaguetis","Ensalada","Helado","Chocolate","Tortilla",
+    "Pollo Asado","Sopa","Queso","Pan","Huevo Frito","Croquetas","Lasaña","Burrito","Hot Dog",
+    "Filete","Pescado","Marisco","Arroz","Fruta","Yogur","Pastel","Churros","Jamón","Empanada",
+    "Galletas","Magdalena","Donut","Batido","Zumo","Leche",
+
+    // nuevas
+    "Croissant","Nachos","Kebab","Falafel","Ramen","Curry","Gazpacho","Crepe","Flan"
+  ],
+
+  Animales: [
+    "León","Tigre","Elefante","Jirafa","Perro","Gato","Ratón","Serpiente","Águila","Tiburón",
+    "Ballena","Pingüino","Canguro","Mono","Vaca","Cerdo","Caballo","Gallina","Rana","Tortuga",
+    "Araña","Abeja","Mariposa","Lobo","Oso","Conejo","Pato","Búho","Cocodrilo","Cebra",
+    "Cangrejo","Medusa","Pulpo","Erizo","Foca",
+
+    // nuevos
+    "Camaleón","Pantera","Hiena","Mapache","Hurón","Castor","Alce","Bisonte","Orca","Morsa"
+  ],
+
+  Transporte: [
+    "Coche","Autobús","Tren","Avión","Bicicleta","Moto","Barco","Submarino","Helicóptero","Cohete",
+    "Monopatín","Taxi","Camión","Ambulancia","Camión de Bomberos","Coche de Policía","Tractor","Patinete","Globo Aerostático","Paracaídas",
+    "Metro","Tranvía","Crucero","Moto de Agua","Ascensor","Teleférico","Velero","Canoa","Dirigible",
+
+    // nuevos
+    "Segway","Limusina","Buggy","Góndola","Zepelín","Kayak","Tren bala","Furgoneta","Caravana"
+  ]
+},
   en: {
     Palabras: [
   "CAT", "TIGER", "LION", "ELEPHANT", "GIRAFFE", "PENGUIN", "DOLPHIN", "SHARK", "EAGLE", "SNAKE",
@@ -79,13 +114,21 @@ const gameData = {
   "SLED", "CART", "SAILBOAT", "CANOE", "AIRSHIP",
   "COOKIES", "MUFFIN", "DONUT", "MILKSHAKE", "JUICE", "MILK", "YOGURT", "CHEESE",
   "BREAD", "RICE", "CAKE", "CHURROS",
-  "FUTSAL", "PADEL", "PSYCHOLOGIST", "ACCOUNTANT"
+  "FUTSAL", "PADEL", "PSYCHOLOGIST", "ACCOUNTANT", 
+  "PRISON","BANK","OFFICE","BEACH","JUNGLE","MOUNTAIN","MILITARY BASE","SPACESHIP","CIRCUS","AMUSEMENT PARK",
+  "COMPASS","FLASHLIGHT","WALKIE-TALKIE","DICE","SAFE","MASK","COSTUME","HOURGLASS","MAGNET","PADLOCK",
+  "VILLAIN","HERO","MUTANT","CLONE","ANGEL","DEMON",
+  "CHAMELEON","PANTHER","HYENA","RACCOON","FERRET","BEAVER","MOOSE","BISON","ORCA","WALRUS",
+  "CROISSANT","NACHOS","KEBAB","FALAFEL","RAMEN","CURRY","GAZPACHO","CREPE","FLAN",
+  "SEGWAY","LIMOUSINE","BUGGY","GONDOLA","ZEPPELIN","KAYAK","BULLET TRAIN","VAN","CARAVAN",
+  "DETECTIVE","SPY","YOUTUBER","INFLUENCER","TRANSLATOR","TOUR GUIDE","DELIVERY PERSON","DESIGNER","COACH",
+  "PARKOUR","SKATE","BMX","CROSSFIT","HALTEROPHILIA","TRIATHLON","PENTATHLON","WRESTLING","WATER SKIING","SLACKLINE"
 ],
-    Deportes: ["Soccer", "Basketball", "Tennis", "Swimming", "Volleyball", "Boxing", "Golf", "Rugby", "Baseball", "Athletics", "Cycling", "Formula 1", "Skiing", "Surfing", "Karate", "Judo", "Ping Pong", "Badminton", "Climbing", "Skating", "Hockey", "Water Polo", "Gymnastics", "Archery", "Rowing", "Handball", "Fencing", "Horse Riding", "Snowboard", "Motorcycling"],
-    Profesiones: ["Doctor", "Firefighter", "Police Officer", "Teacher", "Chef", "Astronaut", "Mechanic", "Lawyer", "Journalist", "Actor", "Singer", "Engineer", "Architect", "Carpenter", "Electrician", "Plumber", "Hairdresser", "Gardener", "Veterinarian", "Pilot", "Flight Attendant", "Waiter", "Painter", "Judge", "Scientist", "Programmer", "Dentist", "Photographer", "Model", "Farmer"],
-    Comida: ["Pizza", "Burger", "Sushi", "Paella", "Tacos", "Spaghetti", "Salad", "Ice Cream", "Chocolate", "Omelette", "Roast Chicken", "Soup", "Cheese", "Bread", "Fried Egg", "Croquettes", "Lasagna", "Burrito", "Hot Dog", "Steak", "Fish", "Seafood", "Rice", "Fruit", "Yogurt", "Cake", "Churros", "Ham", "Pie"],
-    Animales: ["Lion", "Tiger", "Elephant", "Giraffe", "Dog", "Cat", "Mouse", "Snake", "Eagle", "Shark", "Whale", "Penguin", "Kangaroo", "Monkey", "Cow", "Pig", "Horse", "Chicken", "Frog", "Turtle", "Spider", "Bee", "Butterfly", "Wolf", "Bear", "Rabbit", "Duck", "Owl", "Crocodile", "Zebra"],
-    Transporte: ["Car", "Bus", "Train", "Airplane", "Bicycle", "Motorcycle", "Boat", "Submarine", "Helicopter", "Rocket", "Skateboard", "Taxi", "Truck", "Ambulance", "Fire Truck", "Police Car", "Tractor", "Scooter", "Hot Air Balloon", "Parachute", "Subway", "Tram", "Cruise Ship", "Jet Ski", "Elevator", "Cable Car"]
+    Deportes: ["Soccer", "Basketball", "Tennis", "Swimming", "Volleyball", "Boxing", "Golf", "Rugby", "Baseball", "Athletics", "Cycling", "Formula 1", "Skiing", "Surfing", "Karate", "Judo", "Ping Pong", "Badminton", "Climbing", "Skating", "Hockey", "Water Polo", "Gymnastics", "Archery", "Rowing", "Handball", "Fencing", "Horse Riding", "Snowboard", "Motorcycling", "Futsal", "Padel", "Parkour","Skate","BMX","Crossfit","Halterophilia","Triathlon","Pentathlon","Wrestling","Water Skiing","Slackline"],
+    Profesiones: ["Doctor", "Firefighter", "Police Officer", "Teacher", "Chef", "Astronaut", "Mechanic", "Lawyer", "Journalist", "Actor", "Singer", "Engineer", "Architect", "Carpenter", "Electrician", "Plumber", "Hairdresser", "Gardener", "Veterinarian", "Pilot", "Flight Attendant", "Waiter", "Painter", "Judge", "Scientist", "Programmer", "Dentist", "Photographer", "Model", "Farmer", "Psychologist", "Accountant", "Detective","Spy","Youtuber","Influencer","Translator","Tour Guide","Delivery Person","Designer","Coach"],
+    Comida: ["Pizza", "Burger", "Sushi", "Paella", "Tacos", "Spaghetti", "Salad", "Ice Cream", "Chocolate", "Omelette", "Roast Chicken", "Soup", "Cheese", "Bread", "Fried Egg", "Croquettes", "Lasagna", "Burrito", "Hot Dog", "Steak", "Fish", "Seafood", "Rice", "Fruit", "Yogurt", "Cake", "Churros", "Ham", "Pie", "Croissant","Nachos","Kebab","Falafel","Ramen","Curry","Gazpacho","Crepe","Flan"],
+    Animales: ["Lion", "Tiger", "Elephant", "Giraffe", "Dog", "Cat", "Mouse", "Snake", "Eagle", "Shark", "Whale", "Penguin", "Kangaroo", "Monkey", "Cow", "Pig", "Horse", "Chicken", "Frog", "Turtle", "Spider", "Bee", "Butterfly", "Wolf", "Bear", "Rabbit", "Duck", "Owl", "Crocodile", "Zebra",   "CHAMELEON","PANTHER","HYENA","RACCOON","FERRET","BEAVER","MOOSE","BISON","ORCA","WALRUS"],
+    Transporte: ["Car", "Bus", "Train", "Airplane", "Bicycle", "Motorcycle", "Boat", "Submarine", "Helicopter", "Rocket", "Skateboard", "Taxi", "Truck", "Ambulance", "Fire Truck", "Police Car", "Tractor", "Scooter", "Hot Air Balloon", "Parachute", "Subway", "Tram", "Cruise Ship", "Jet Ski", "Elevator", "Cable Car", "Dirigible", "Segway","Limousine","Buggy","Gondola","Zeppelin","Kayak","Bullet Train","Van","Caravan"]
   },
   de: {
     Palabras: [
@@ -104,13 +147,36 @@ const gameData = {
       "HOCKEY", "WASSERBALL", "TURNEN", "BOGENSCHIESSEN", "RUDERN", "HANDBALL", "FECHTEN", "REITEN", "SNOWBOARD", "MOTORRADFAHREN",
       "MECHANIKER", "ANWALT", "JOURNALIST", "SCHAUSPIELER", "SÄNGER", "INGENIEUR", "ARCHITEKT", "TISCHLER", "ELEKTRIKER", "KLEMPNER",
       "FRISEUR", "GÄRTNER", "TIERARZT", "PILOT", "FLUGBEGLEITER", "KELLNER", "MALER", "RICHTER", "WISSENSCHAFTLER", "PROGRAMMIERER",
-      "ZAHNARZT", "FOTOGRAF", "MODEL", "BAUER"
+      "ZAHNARZT", "FOTOGRAF", "MODEL", "BAUER",
+      "BIRNE", "WASSERMELONE", "MELONE", "KIWI", "ANANAS",
+    "HAMBURGERLADEN", "CAFÉ", "APOTHEKE", "BÄCKEREI", "JUWELIER",
+    "COMPUTER", "TABLET", "TASTATUR", "MAUS", "DRUCKER", "SATELLIT", "PLANET", "GALAXIE", "KOMET", "METEORIT",
+    "SCHAL", "JACKE", "HANDSCHUHE", "SOCKEN", "PYJAMA",
+    "PRINZESSIN", "RITTER", "SAMURAI", "VIKINGER", "ZAUBERER",
+    "SCHLOSS", "BRÜCKE", "TURM", "STADION", "LEUCHTTURM",
+    "KRABBE", "MEDUSE", "OCTOPUS", "SEEIGEL", "SEEHUND",
+    "SCHLITTEN", "KARRE", "SEGELBOOT", "KANU", "LUFTSCHIFF",
+    "KEKSE", "MUFFIN", "DONUT", "MILKSHAKE", "SAFT", "MILCH", "YOGHURT", "KÄSE",
+    "BROT", "REIS", "PASTETE", "CHURROS",
+    "FUSSBALL SALA", "PÁDEL", "PSYCHOLOGE", "BUCHHALTER",
+    "GEFÄNGNIS", "BANK", "BÜRO", "STRAND", "DSCHUNGEL", "BERG", "MILITÄRBASIS", "RAUMSCHIFF", "ZIRKUS", "VERGNÜGUNGSPARK",
+    "KOMPASS", "TASCHENLAMPE", "WALKIE-TALKIE", "WÜRFEL", "SAFE", "MASKE", "KOSTÜM", "STUNDENGLAS", "MAGNET", "VORHANGSCHLOSS",
+    "SCHURKE", "HELD", "MUTANT", "KLON", "ENGEL", "DEMON",
+    "CHAMÄLEON", "PANTHER", "HYÄNE", "WASCHBÄR", "FRETTCHEN", "BIBER", "ELCH", "BISON", "ORCA", "WALROSS",
+    "CROISSANT", "NACHOS", "KEBAB", "FALAFEL", "RAMEN", "CURRY", "GAZPACHO", "CREPE", "FLAN",
+    "SEGWAY", "LIMUSINE", "BUGGY", "GONDOLA", "ZEPPELIN", "KAYAK", "HOCHGESCHWINDIGKEITSZUG", "VAN", "CARAVAN",
+    "DETEKTIV", "SPION", "YOUTUBER", "INFLUENCER", "ÜBERSETZER", "REISEFÜHRER", "LIEFERANT", "DESIGNER", "TRAINER",
+    "PARKOUR", "SKATE", "BMX", "CROSSFIT", "HALTEROFILIE", "TRIATHLON", "PENTATHLON", "WRESTLING", "WASSERSKI", "SLACKLINE"
+
+    
     ],
-    Deportes: ["Fußball", "Basketball", "Tennis", "Schwimmen", "Volleyball", "Boxen", "Golf", "Rugby", "Baseball", "Leichtathletik", "Radfahren", "Formel 1", "Skifahren", "Surfen", "Karate", "Judo", "Tischtennis", "Badminton", "Klettern", "Eislaufen", "Hockey", "Wasserball", "Turnen", "Bogenschießen", "Rudern", "Handball", "Fechten", "Reiten", "Snowboard", "Motorradfahren"],
-    Profesiones: ["Arzt", "Feuerwehrmann", "Polizist", "Lehrer", "Koch", "Astronaut", "Mechaniker", "Anwalt", "Journalist", "Schauspieler", "Sänger", "Ingenieur", "Architekt", "Tischler", "Elektriker", "Klempner", "Friseur", "Gärtner", "Tierarzt", "Pilot", "Flugbegleiter", "Kellner", "Maler", "Richter", "Wissenschaftler", "Programmierer", "Zahnarzt", "Fotograf", "Model", "Bauer"],
-    Comida: ["Pizza", "Burger", "Sushi", "Paella", "Tacos", "Spaghetti", "Salat", "Eis", "Schokolade", "Omelett", "Brathähnchen", "Suppe", "Käse", "Brot", "Spiegelei", "Kroketten", "Lasagne", "Burrito", "Hot Dog", "Steak", "Fisch", "Meeresfrüchte", "Reis", "Obst", "Joghurt", "Kuchen", "Churros", "Schinken", "Empanada"],
-    Animales: ["Löwe", "Tiger", "Elefant", "Giraffe", "Hund", "Katze", "Maus", "Schlange", "Adler", "Hai", "Wal", "Pinguin", "Känguru", "Affe", "Kuh", "Schwein", "Pferd", "Huhn", "Frosch", "Schildkröte", "Spinne", "Biene", "Schmetterling", "Wolf", "Bär", "Hase", "Ente", "Eule", "Krokodil", "Zebra"],
-    Transporte: ["Auto", "Bus", "Zug", "Flugzeug", "Fahrrad", "Motorrad", "Schiff", "U-Boot", "Hubschrauber", "Rakete", "Skateboard", "Taxi", "LKW", "Krankenwagen", "Feuerwehrauto", "Polizeiauto", "Traktor", "Roller", "Heißluftballon", "Fallschirm", "U-Bahn", "Straßenbahn", "Kreuzfahrtschiff", "Jetski", "Aufzug", "Seilbahn"]
+    Deportes: ["Fußball", "Basketball", "Tennis", "Schwimmen", "Volleyball", "Boxen", "Golf", "Rugby", "Baseball", "Leichtathletik", "Radfahren", "Formel 1", "Skifahren", "Surfen", "Karate", "Judo", "Tischtennis", "Badminton", "Klettern", "Eislaufen", "Hockey", "Wasserball", "Turnen", "Bogenschießen", "Rudern", "Handball", "Fechten", "Reiten", "Snowboard", "Motorradfahren", "Fußball Sala", "Pádel", "Parkour","Skate","BMX","Crossfit","Halterofilie","Triathlon","Pentathlon","Wrestling","Wasserski","Slackline"],
+    Profesiones: ["Arzt", "Feuerwehrmann", "Polizist", "Lehrer", "Koch", "Astronaut", "Mechaniker", "Anwalt", "Journalist", "Schauspieler", "Sänger", "Ingenieur", "Architekt", "Tischler", "Elektriker", "Klempner", "Friseur", "Gärtner", "Tierarzt", "Pilot", "Flugbegleiter", "Kellner", "Maler", "Richter", "Wissenschaftler", "Programmierer", "Zahnarzt", "Fotograf", "Model", "Bauer", "Psychologe", "Buchhalter", "Detektiv","Spion","Youtuber","Influencer","Übersetzer","Reiseführer","Lieferant","Designer","Trainer"],
+    Comida: ["Pizza", "Burger", "Sushi", "Paella", "Tacos", "Spaghetti", "Salat", "Eis", "Schokolade", "Omelett", "Brathähnchen", "Suppe", "Käse", "Brot", "Spiegelei", "Kroketten", "Lasagne", "Burrito", "Hot Dog", "Steak", "Fisch", "Meeresfrüchte", "Reis", "Obst", "Joghurt", "Kuchen", "Churros", "Schinken", "Empanada", "Croissant","Nachos","Kebab","Falafel","Ramen","Curry","Gazpacho","Crepe","Flan"],
+    Animales: ["Löwe", "Tiger", "Elefant", "Giraffe", "Hund", "Katze", "Maus", "Schlange", "Adler", "Hai", "Wal", "Pinguin", "Känguru", "Affe", "Kuh", "Schwein", "Pferd", "Huhn", "Frosch", "Schildkröte", "Spinne", "Biene", "Schmetterling", "Wolf", "Bär", "Hase", "Ente", "Eule", "Krokodil", "Zebra",
+    "CHAMÄLEON", "PANTHER", "HYÄNE", "WASCHBÄR", "FRETTCHEN", "BIBER", "ELCH", "BISON", "ORCA", "WALROSS"
+     ],
+    Transporte: ["Auto", "Bus", "Zug", "Flugzeug", "Fahrrad", "Motorrad", "Schiff", "U-Boot", "Hubschrauber", "Rakete", "Skateboard", "Taxi", "LKW", "Krankenwagen", "Feuerwehrauto", "Polizeiauto", "Traktor", "Roller", "Heißluftballon", "Fallschirm", "U-Bahn", "Straßenbahn", "Kreuzfahrtschiff", "Jetski", "Aufzug", "Seilbahn", "Luftschiff", "Segway","Limousine","Buggy","Gondola","Zeppelin","Kayak","Hochgeschwindigkeitszug","Van","Caravan"]
   },
   it: {
     Palabras: [
@@ -129,13 +195,24 @@ const gameData = {
       "HOCKEY", "PALLANUOTO", "GINNASTICA", "TIRO CON L'ARCO", "CANOTTAGGIO", "PALLAMANO", "SCHERMA", "EQUITAZIONE", "SNOWBOARD", "MOTOCICLISMO",
       "MECCANICO", "AVVOCATO", "GIORNALISTA", "ATTORE", "CANTANTE", "INGEGNERE", "ARCHITETTO", "FALEGNAME", "ELETTRICISTA", "IDRAULICO",
       "PARRUCCHIERE", "GIARDINIERE", "VETERINARIO", "PILOTA", "ASSISTENTE DI VOLO", "CAMERIERE", "PITTORE", "GIUDICE", "SCIENZIATO", "PROGRAMMATORE",
-      "DENTISTA", "FOTOGRAFO", "MODELLO", "CONTADINO"
+      "DENTISTA", "FOTOGRAFO", "MODELLO", "CONTADINO",
+      "PSICOLOGO", "CONTABILE",
+
+      // nuevos
+      "DETECTIVE", "SPIONAGGIO", "YOUTUBER", "INFLUENCER", "TRADUTTORE", "GUIDA TURISTICA", "RIDER", "DESIGNER", "ALLENATORE",
+      "PARKOUR", "SKATE", "BMX", "CROSSFIT", "HALTEROFILIA", "TRIATLÓN", "PENTATLÓN", "LUCHA LIBRE", "ESQUÍ ACUÁTICO", "SLACKLINE",
+      "PRIGIONE", "BANCA", "UFFICIO", "SPIAGGIA", "GIUNGLA", "MONTAGNA", "BASE MILITARE", "SPAZIOLANCIA", "CIRCO", "PARCO DIVERTIMENTI",
+      "BUSSOLA", "TORCIA", "RICETRASMETTITORE", "DADO", "CASSAFORTE", "MASCHERA", "COSTUME", "CLESSIDRA", "MAGNETE", "LUCCCHETTO",
+      "VILLAIN", "HERO", "MUTANT", "CLONE", "ANGEL", "DEMON",
+      "CHAMELEON", "PANTHER", "HYENA", "RACCOON", "FERRET", "BEAVER", "MOOSE", "BISON", "ORCA", "WALRUS",
+      "CROISSANT", "NACHOS", "KEBAB", "FALAFEL", "RAMEN", "CURRY", "GAZPACHO", "CREPE", "FLAN",
+      "SEGWAY", "LIMUSINE", "BUGGY", "GONDOLA", "ZEPPELIN", "KAYAK", "BULLET TRAIN", "VAN", "CARAVAN",
     ],
-    Deportes: ["Calcio", "Pallacanestro", "Tennis", "Nuoto", "Pallavolo", "Pugilato", "Golf", "Rugby", "Baseball", "Atletica", "Ciclismo", "Formula 1", "Sci", "Surf", "Karate", "Judo", "Ping Pong", "Badminton", "Arrampicata", "Pattinaggio", "Hockey", "Pallanuoto", "Ginnastica", "Tiro con l'arco", "Canottaggio", "Pallamano", "Scherma", "Equitazione", "Snowboard", "Motociclismo"],
-    Profesiones: ["Medico", "Vigile del Fuoco", "Poliziotto", "Insegnante", "Cuoco", "Astronauta", "Meccanico", "Avvocato", "Giornalista", "Attore", "Cantante", "Ingegnere", "Architetto", "Falegname", "Elettricista", "Idraulico", "Parrucchiere", "Giardiniere", "Veterinario", "Pilota", "Assistente di Volo", "Cameriere", "Pittore", "Giudice", "Scienziato", "Programmatore", "Dentista", "Fotografo", "Modello", "Contadino"],
-    Comida: ["Pizza", "Hamburger", "Sushi", "Paella", "Tacos", "Spaghetti", "Insalata", "Gelato", "Cioccolato", "Frittata", "Pollo Arrosto", "Zuppa", "Formaggio", "Pane", "Uovo Fritto", "Crocchette", "Lasagna", "Burrito", "Hot Dog", "Bistecca", "Pesce", "Frutti di Mare", "Riso", "Frutta", "Yogurt", "Torta", "Churros", "Prosciutto", "Empanada"],
-    Animales: ["Leone", "Tigre", "Elefante", "Giraffa", "Cane", "Gatto", "Topo", "Serpente", "Aquila", "Squalo", "Balena", "Pinguino", "Canguro", "Scimmia", "Mucca", "Maiale", "Cavallo", "Gallina", "Rana", "Tartaruga", "Ragno", "Ape", "Farfalla", "Lupo", "Orso", "Coniglio", "Anatra", "Gufo", "Coccodrillo", "Zebra"],
-    Transporte: ["Auto", "Autobus", "Treno", "Aereo", "Bicicletta", "Moto", "Barca", "Sottomarino", "Elicottero", "Razzo", "Skateboard", "Taxi", "Camion", "Ambulanza", "Camion dei Pompieri", "Auto della Polizia", "Trattore", "Monopattino", "Mongolfiera", "Paracadute", "Metropolitana", "Tram", "Nave da Crociera", "Moto d'acqua", "Ascensore", "Funivia"]
+    Deportes: ["Calcio", "Pallacanestro", "Tennis", "Nuoto", "Pallavolo", "Pugilato", "Golf", "Rugby", "Baseball", "Atletica", "Ciclismo", "Formula 1", "Sci", "Surf", "Karate", "Judo", "Ping Pong", "Badminton", "Arrampicata", "Pattinaggio", "Hockey", "Pallanuoto", "Ginnastica", "Tiro con l'arco", "Canottaggio", "Pallamano", "Scherma", "Equitazione", "Snowboard", "Motociclismo", "Futsal", "Padel", "Parkour","Skate","BMX","Crossfit","Halterofilia","Triatlón","Pentatlón","Lucha Libre","Esquí Acuático","Slackline"],
+    Profesiones: ["Medico", "Vigile del Fuoco", "Poliziotto", "Insegnante", "Cuoco", "Astronauta", "Meccanico", "Avvocato", "Giornalista", "Attore", "Cantante", "Ingegnere", "Architetto", "Falegname", "Elettricista", "Idraulico", "Parrucchiere", "Giardiniere", "Veterinario", "Pilota", "Assistente di Volo", "Cameriere", "Pittore", "Giudice", "Scienziato", "Programmatore", "Dentista", "Fotografo", "Modello", "Contadino", "Psicologo", "Contabile",],
+    Comida: ["Pizza", "Hamburger", "Sushi", "Paella", "Tacos", "Spaghetti", "Insalata", "Gelato", "Cioccolato", "Frittata", "Pollo Arrosto", "Zuppa", "Formaggio", "Pane", "Uovo Fritto", "Crocchette", "Lasagna", "Burrito", "Hot Dog", "Bistecca", "Pesce", "Frutti di Mare", "Riso", "Frutta", "Yogurt", "Torta", "Churros", "Prosciutto", "Empanada", "Croissant","Nachos","Kebab","Falafel","Ramen","Curry","Gazpacho","Crepe","Flan"],
+    Animales: ["Leone", "Tigre", "Elefante", "Giraffa", "Cane", "Gatto", "Topo", "Serpente", "Aquila", "Squalo", "Balena", "Pinguino", "Canguro", "Scimmia", "Mucca", "Maiale", "Cavallo", "Gallina", "Rana", "Tartaruga", "Ragno", "Ape", "Farfalla", "Lupo", "Orso", "Coniglio", "Anatra", "Gufo", "Coccodrillo", "Zebra", "CHAMELEON", "PANTHER", "HYENA", "RACCOON", "FERRET", "BEAVER", "MOOSE", "BISON", "ORCA", "WALRUS"],
+    Transporte: ["Auto", "Autobus", "Treno", "Aereo", "Bicicletta", "Moto", "Barca", "Sottomarino", "Elicottero", "Razzo", "Skateboard", "Taxi", "Camion", "Ambulanza", "Camion dei Pompieri", "Auto della Polizia", "Trattore", "Monopattino", "Mongolfiera", "Paracadute", "Metropolitana", "Tram", "Nave da Crociera", "Moto d'acqua", "Ascensore", "Funivia", "Dirigibile", "Segway","Limousine","Buggy","Gondola","Zeppelin","Kayak","Bullet Train","Van","Caravan"]
   },
   fr: {
     Palabras: [
@@ -154,16 +231,27 @@ const gameData = {
       "HOCKEY", "WATER POLO", "GYMNASTIQUE", "TIR À L'ARC", "AVIRON", "HANDBALL", "ESCRIME", "ÉQUITATION", "SNOWBOARD", "MOTOCYCLISME",
       "MÉCANICIEN", "AVOCAT", "JOURNALISTE", "ACTEUR", "CHANTEUR", "INGÉNIEUR", "ARCHITECTE", "MENUISIER", "ÉLECTRICIEN", "PLOMBIER",
       "COIFFEUR", "JARDINIER", "VÉTÉRINAIRE", "PILOTE", "HÔTESSE DE L'AIR", "SERVEUR", "PEINTRE", "JUGE", "SCIENTIFIQUE", "PROGRAMMEUR",
-      "DENTISTE", "PHOTOGRAPHE", "MANNEQUIN", "FERMIER"
+      "DENTISTE", "PHOTOGRAPHE", "MANNEQUIN", "FERMIER",
+      "PSYCHOLOGUE", "COMPTABLE",
+      // nuevos
+      "DÉTECTIVE", "ESPION", "YOUTUBER", "INFLUENCEUR", "TRADUCTEUR", "GUIDE TOURISTIQUE", "LIVREUR", "DESIGNER", "COACH",
+      "PARKOUR", "SKATE", "BMX", "CROSSFIT", "HALTEROPHILIE", "TRIATHLON", "PENTATHLON", "WRESTLING", "WATER SKIING", "SLACKLINE",
+      "PRISON", "BANQUE", "BUREAU", "PLAGE", "JUNGLE", "MONTAGNE", "BASE MILITAIRE", "VAISSEAU SPATIAL", "CIRQUE", "PARC D'ATTRACTIONS",
+      "BOUSSOLE", "LAMPE TORCHE", "RADIO", "DÉ", "COFFRE-FORT", "MASQUE", "COSTUME", "SABLIER", "AIMANT", "CADENAS",
+      "VILLAIN", "HÉROS", "MUTANT", "CLONE", "ANGE", "DÉMON",
+      "CHAMÉLÉON", "PANTHÈRE", "HYÈNE", "RATON LAVEUR", "FURET", "CASTOR", "ORIGNAL", "BISON", "ORQUE", "MORSE",
+      "CROISSANT", "NACHOS", "KEBAB", "FALAFEL", "RAMEN", "CURRY", "GAZPACHO", "CRÊPE", "FLAN",
+      "SEGWAY", "LIMOUSINE", "BUGGY", "GONDOLA", "ZEPPELIN", "KAYAK", "BULLET TRAIN", "VAN", "CARAVAN"
     ],
-    Deportes: ["Football", "Basketball", "Tennis", "Natation", "Volley-ball", "Boxe", "Golf", "Rugby", "Baseball", "Athlétisme", "Cyclisme", "Formule 1", "Ski", "Surf", "Karate", "Judo", "Ping Pong", "Badminton", "Escalade", "Patinage", "Hockey", "Water Polo", "Gymnastique", "Tir à l'arc", "Aviron", "Handball", "Escrime", "Équitation", "Snowboard", "Motocyclisme"],
-    Profesiones: ["Docteur", "Pompier", "Policier", "Enseignant", "Cuisinier", "Astronaute", "Mécanicien", "Avocat", "Journaliste", "Acteur", "Chanteur", "Ingénieur", "Architecte", "Menuisier", "Électricien", "Plombier", "Coiffeur", "Jardinier", "Vétérinaire", "Pilote", "Hôtesse de l'air", "Serveur", "Peintre", "Juge", "Scientifique", "Programmeur", "Dentiste", "Photographe", "Mannequin", "Fermier"],
+    Deportes: ["Football", "Basketball", "Tennis", "Natation", "Volley-ball", "Boxe", "Golf", "Rugby", "Baseball", "Athlétisme", "Cyclisme", "Formule 1", "Ski", "Surf", "Karate", "Judo", "Ping Pong", "Badminton", "Escalade", "Patinage", "Hockey", "Water Polo", "Gymnastique", "Tir à l'arc", "Aviron", "Handball", "Escrime", "Équitation", "Snowboard", "Motocyclisme", "Football Sala", "Pádel", "Parkour","Skate","BMX","Crossfit","Halterophilie","Triathlon","Pentathlon","Wrestling","Water Skiing","Slackline"],
+    Profesiones: ["Docteur", "Pompier", "Policier", "Enseignant", "Cuisinier", "Astronaute", "Mécanicien", "Avocat", "Journaliste", "Acteur", "Chanteur", "Ingénieur", "Architecte", "Menuisier", "Électricien", "Plombier", "Coiffeur", "Jardinier", "Vétérinaire", "Pilote", "Hôtesse de l'air", "Serveur", "Peintre", "Juge", "Scientifique", "Programmeur", "Dentiste", "Photographe", "Mannequin", "Fermier", "Psychologue", "Comptable", "Détective", "Espion", "Youtuber", "Influenceur", "Traducteur", "Guide Touristique", "Livreur", "Designer", "Coach"],
     Comida: ["Pizza", "Hamburger", "Sushi", "Pasta", "Glace", "Chocolat", "Café", "Bièrre", "Vin", "Eau",
       "Hachis Parmentier", "Soupe", "Fromage", "Pain", "Omelette", "Croquettes", "Lasagne", "Burrito", "Hot Dog",
-      "Steak", "Poisson", "Fruits de Mer", "Riz", "Fruit", "Yogourt", "Gâteau", "Churros", "Jambon", "Empanada"
+      "Steak", "Poisson", "Fruits de Mer", "Riz", "Fruit", "Yogourt", "Gâteau", "Churros", "Jambon", "Empanada",
+      "Croissant","Nachos","Kebab","Falafel","Ramen","Curry","Gazpacho","Crêpe","Flan"
     ],
-    Animales: ["Lion", "Tigre", "Éléphant", "Girafe", "Chien", "Chat", "Souris", "Serpent", "Aigle", "Requin", "Baleine", "Pingouin", "Kangourou", "Singe", "Vache", "Cochon", "Cheval", "Poulet", "Grenouille", "Tortue", "Araignée", "Abeille", "Papillon", "Loup", "Ours", "Lapin", "Canard", "Hibou", "Crocodile", "Zèbre"],
-    Transporte: ["Voiture", "Bus", "Train", "Avion", "Bicyclette", "Moto", "Bateau", "Sous-marin", "Hélicoptère", "Roquette", "Skateboard", "Taxi", "Camion", "Ambulance", "Camion de pompiers", "Voiture de police", "Tracteur", "Trottinette électrique", "Montgolfière", "Parachute", "Métro", "Tramway", "Croisière", "Jet ski", "Ascenseur", "Téléphérique"]
+    Animales: ["Lion", "Tigre", "Éléphant", "Girafe", "Chien", "Chat", "Souris", "Serpent", "Aigle", "Requin", "Baleine", "Pingouin", "Kangourou", "Singe", "Vache", "Cochon", "Cheval", "Poulet", "Grenouille", "Tortue", "Araignée", "Abeille", "Papillon", "Loup", "Ours", "Lapin", "Canard", "Hibou", "Crocodile", "Zèbre", "CHAMÉLÉON", "PANTHÈRE", "HYÈNE", "RATON LAVEUR", "FURET", "CASTOR", "ORIGNAL", "BISON", "ORQUE", "MORSE"],
+    Transporte: ["Voiture", "Bus", "Train", "Avion", "Bicyclette", "Moto", "Bateau", "Sous-marin", "Hélicoptère", "Roquette", "Skateboard", "Taxi", "Camion", "Ambulance", "Camion de pompiers", "Voiture de police", "Tracteur", "Trottinette électrique", "Montgolfière", "Parachute", "Métro", "Tramway", "Croisière", "Jet ski", "Ascenseur", "Téléphérique", "Dirigeable", "Segway","Limousine","Buggy","Gondola","Zeppelin","Kayak","Bullet Train","Van","Caravan"]
   },
   pt: {
     Palabras: [
@@ -182,15 +270,27 @@ const gameData = {
       "HOQUEI", "POLO AQUÁTICO", "GINÁSTICA", "TIRO COM ARCO", "REMO", "HANDEBOL", "ESGRIMA", "EQUITACÃO", "SNOWBOARD", "MOTOCICLISMO",
       "MECÂNICO", "ADVOGADO", "JORNALISTA", "ATOR", "CANTOR", "ENGENHEIRO", "ARQUITETO", "CARPINTEIRO", "ELETRICISTA", "ENCANADOR",
       "BARBEIRO", "JARDINEIRO", "VETERINÁRIO", "PILOTO", "COMISSÁRIO DE BORDO", "GARÇOM", "PINTOR", "JUIZ", "CIENTISTA", "PROGRAMADOR",
-      "DENTISTA", "FOTÓGRAFO", "MODELO", "FAZENDEIRO"
+      "DENTISTA", "FOTÓGRAFO", "MODELO", "FAZENDEIRO", "PSICÓLOGO", "CONTADOR",
+      "DETECTIVE", "ESPIONAGEM", "YOUTUBER", "INFLUENCER", "TRADUTOR", "GUIA TURÍSTICO", "ENTREGADOR", "DESIGNER", "TREINADOR",
+      "PARKOUR", "SKATE", "BMX", "CROSSFIT", "HALTEROFILIA", "TRIATHLON", "PENTATHLON", "WRESTLING", "WASSER SKIING", "SLACKLINE",
+      "PRISÃO", "BANCO", "ESCRITÓRIO", "PRAIA", "SELVA", "MONTANHA", "BASE MILITAR", "NAVE ESPACIAL", "CIRCO", "PARQUE DE DIVERSÕES",
+      "BUSSOLA", "TOCHA", "RÁDIO", "DADO", "COFRE", "MÁSCARA", "COSTUME", "AMPULHETA", "ÍMÃ", "CADEADO",
+      "VILÃO", "HERÓI", "MUTANTE", "CLONE", "ANJO", "DEMON",
+      "CHAMELEON", "PANTERA","HIENA","GUAXINIM","FURÃO","CASTOR","ALCE","BISÃO","ORCA","MORSA",
+"CROISSANT","NACHOS","KEBAB","FALAFEL","RAMEN","CURRY","GAZPACHO","CREPE","FLAN",
+"SEGWAY","LIMOUSINE","BUGGY","GÔNDOLA","ZEPPELIN","CAIAQUE","TREM-BALA","VAN","CARAVANA",
+"DETETIVE","ESPIÃO","YOUTUBER","INFLUENCER","TRADUTOR","GUIA TURÍSTICO","ENTREGADOR","DESIGNER","TREINADOR",
+"PARKOUR","SKATE","BMX","CROSSFIT","HALTEROFILISMO","TRIATLO","PENTATLO","LUTA LIVRE","ESQUI AQUÁTICO","SLACKLINE"
     ],
-    Deportes: ["Futebol", "Basquete", "Tênis", "Natação", "Voleibol", "Boxe", "Golfe", "Rúgbi", "Beisebol", "Atletismo", "Ciclismo", "Fórmula 1", "Esqui", "Surfe", "Karate", "Judô", "Ping Pong", "Badminton", "Escalada", "Patinação", "Hoquei", "Polo Aquático", "Ginástica", "Tiro com Arco", "Remo", "Handebol", "Esgrima", "Equitação", "Snowboard", "Motociclismo"],
-    Profesiones: ["Doutor", "Bombeiro", "Policial", "Professor", "Cozinheiro", "Astronauta", "Mecânico", "Advogado", "Jornalista", "Ator", "Cantor", "Engenheiro", "Arquiteto", "Carpinteiro", "Eletricista", "Encanador", "Barbeiro", "Jardineiro", "Veterinário", "Piloto", "Comissário de Bordo", "Garçom", "Pintor", "Juiz", "Cientista", "Programador", "Dentista", "Fotógrafo", "Modelo", "Fazendeiro"],
+    Deportes: ["Futebol", "Basquete", "Tênis", "Natação", "Voleibol", "Boxe", "Golfe", "Rúgbi", "Beisebol", "Atletismo", "Ciclismo", "Fórmula 1", "Esqui", "Surfe", "Karate", "Judô", "Ping Pong", "Badminton", "Escalada", "Patinação", "Hoquei", "Polo Aquático", "Ginástica", "Tiro com Arco", "Remo", "Handebol", "Esgrima", "Equitação", "Snowboard", "Motociclismo", "Futsal", "Pádel", "Parkour","Skate","BMX","Crossfit","Halterofilia","Triatlo","Pentatlo","Luta Livre","Esqui Aquático","Slackline"],
+    Profesiones: ["Doutor", "Bombeiro", "Policial", "Professor", "Cozinheiro", "Astronauta", "Mecânico", "Advogado", "Jornalista", "Ator", "Cantor", "Engenheiro", "Arquiteto", "Carpinteiro", "Eletricista", "Encanador", "Barbeiro", "Jardineiro", "Veterinário", "Piloto", "Comissário de Bordo", "Garçom", "Pintor", "Juiz", "Cientista", "Programador", "Dentista", "Fotógrafo", "Modelo", "Fazendeiro", "Psicólogo", "Contador", "Detetive", "Espião", "Youtuber", "Influencer", "Tradutor", "Guia Turístico", "Entregador", "Designer", "Treinador"],
     Comida: ["Pizza", "Hambúrguer", "Sushi", "Massa", "Sorvete", "Chocolate", "Café", "Cerveja", "Vinho", "Água",
       "Escondidinho", "Sopa", "Queijo", "Pão", "Omelete", "Croquete", "Lasanha", "Burrito", "Hot Dog",
-      "Bife", "Peixe", "Frutos do Mar", "Arroz", "Fruta", "Iogurte", "Bolo", "Churros", "Presunto", "Empanada"
+      "Bife", "Peixe", "Frutos do Mar", "Arroz", "Fruta", "Iogurte", "Bolo", "Churros", "Presunto", "Empanada",
+      "Croissant","Nachos","Kebab","Falafel","Ramen","Curry","Gazpacho","Crepe","Flan"
     ],
-    Animales: ["Leão", "Tigre", "Elefante", "Girafa", "Cachorro", "Gato", "Rato", "Serpente", "Águia", "Tubarão", "Baleia", "Pinguim", "Canguru", "Macaco", "Vaca", "Porco", "Cavalo", "Frango", "Sapo", "Tartaruga", "Aranha", "Abelha", "Borboleta", "Lobo", "Urso", "Coelho", "Pato", "Coruja", "Crocodilo", "Zebra"],
+    Animales: ["Leão", "Tigre", "Elefante", "Girafa", "Cachorro", "Gato", "Rato", "Serpente", "Águia", "Tubarão", "Baleia", "Pinguim", "Canguru", "Macaco", "Vaca", "Porco", "Cavalo", "Frango", "Sapo", "Tartaruga", "Aranha", "Abelha", "Borboleta", "Lobo", "Urso", "Coelho", "Pato", "Coruja", "Crocodilo", "Zebra"
+    ],
     Transporte: ["Carro", "Ônibus", "Trem", "Avião", "Bicicleta", "Moto", "Barco", "Submarino", "Helicóptero", "Foguete", "Skateboard", "Táxi", "Caminhão", "Ambulância", "Caminhão de Bombeiros", "Carro de Polícia", "Trator", "Patinete Elétrico", "Mongolfiera", "Paraquedas", "Metrô", "Tramway", "Cruzeiro", "Jet Ski", "Elevador", "Teleférico"]
   },
   ja: {

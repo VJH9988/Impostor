@@ -30,7 +30,8 @@ const languages = [
   { code: 'ru', label: 'Русский', flag: '🇷🇺' },
   { code: 'es_mx', label: 'Español Latino', flag: '🇲🇽' },
   { code: 'hi', label: 'हिन्दी', flag: '🇮🇳' },
-
+  { code: 'tr', label: 'Türkçe', flag: '🇹🇷' },
+  { code: 'sr', label: 'Српски', flag: '🇷🇸' },
 ];
 
 export default function HomeScreen() {
