@@ -36,6 +36,21 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials
+credentials.json
+service-account*.json
+
+# Android signing credentials
+*.keystore
+
+# Editor settings
+.vscode/
+
 app-example
 
 # generated native folders
